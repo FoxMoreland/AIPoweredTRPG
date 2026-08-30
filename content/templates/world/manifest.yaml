@@ -1,0 +1,15 @@
+# 复制整个 world 目录到 content/worlds/<世界 ID>/ 后填写。
+schemaVersion: 1
+id: replace-with-world-id
+version: 0.1.0
+title: 未命名世界
+locale: zh-CN
+summary: ''
+entrypoints: []
+rules: []
+presentation:
+  productName: 待填写作品名称
+  communicationLabel: 通信
+  contactLabel: 联系人
+  sendLabel: 发送
+  receiveLabel: 接收

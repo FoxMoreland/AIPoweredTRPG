@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #e8e4d8;
+  --color-muted: #9d9f96;
+  --color-dim: #71756b;
+  --color-line: rgba(223, 212, 183, 0.13);
+  --color-panel: rgba(26, 29, 24, 0.82);
+  --color-panel-strong: #1b1e19;
+  --color-gold: #c7a96b;
+  --color-green: #829c79;
+  --color-red: #c87b6d;
+  --color-abyss: #10120f;
+  --font-serif-cn: 'Noto Serif SC', 'SimSun', serif;
+  --font-sans-cn: 'Source Sans 3', 'Microsoft YaHei', sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    background:
+      radial-gradient(1100px 500px at 85% -10%, rgba(199, 169, 107, 0.08), transparent 60%),
+      radial-gradient(900px 600px at -10% 110%, rgba(130, 156, 121, 0.06), transparent 55%),
+      var(--color-abyss);
+    color: var(--color-ink);
+    font-family: var(--font-sans-cn);
+    font-synthesis: none;
+    margin: 0;
+  }
+
+  ::selection {
+    background: rgba(199, 169, 107, 0.35);
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -48%) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@layer components {
+  .dialog-overlay[data-state='open'] {
+    animation: overlay-in 0.15s ease-out;
+  }
+
+  .dialog-content[data-state='open'] {
+    animation: dialog-in 0.18s ease-out;
+  }
+
+  .panel {
+    background: var(--color-panel);
+    border: 1px solid var(--color-line);
+    border-radius: 0.75rem;
+    backdrop-filter: blur(8px);
+  }
+
+  .narrative {
+    font-family: var(--font-serif-cn);
+    line-height: 1.9;
+    letter-spacing: 0.01em;
+  }
+
+  .scrollbar-gutter-stable {
+    scrollbar-gutter: stable;
+  }
+
+  .adventure-save-list {
+    display: flex;
+  }
+
+  .adventure-workbench-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .adventure-reader-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .adventure-inline-inspector {
+    display: flex;
+    min-height: 16rem;
+  }
+
+  .inspector-trigger {
+    display: none;
+  }
+
+  .adventure-composer {
+    flex: none;
+    overflow: visible;
+  }
+
+  .adventure-composer-collapsed {
+    height: 44px;
+    min-height: 44px;
+    max-height: 44px;
+    overflow: hidden;
+  }
+
+  .player-input-advanced {
+    max-height: min(26rem, 70dvh);
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+  }
+
+  .reader-surface {
+    background: linear-gradient(180deg, rgba(26, 29, 24, 0.52), rgba(16, 18, 15, 0.32));
+  }
+
+  .reader-toolbar {
+    color: var(--color-dim);
+    opacity: 0.28;
+  }
+
+  .reader-toolbar:hover,
+  .reader-toolbar:focus-within {
+    opacity: 1;
+  }
+
+  .reader-toolbar > span {
+    font-size: 10px;
+  }
+
+  .reader-content > p {
+    margin: 0 0 1.15em;
+  }
+
+  .reader-content > p:last-child {
+    margin-bottom: 0;
+  }
+
+  .reader-history-surface {
+    background: transparent;
+  }
+}
+
+@media (min-width: 1024px) {
+  .adventure-save-list {
+    display: none;
+  }
+
+  .adventure-inline-inspector {
+    display: none;
+  }
+
+  .inspector-trigger {
+    display: inline-flex;
+  }
+
+  .adventure-composer {
+    height: clamp(240px, 30vh, 300px);
+    min-height: 0;
+    max-height: none;
+  }
+
+  .adventure-composer.adventure-composer-collapsed {
+    height: 44px;
+    min-height: 44px;
+    max-height: 44px;
+  }
+
+  .player-input-hint {
+    opacity: 0.65;
+  }
+}
+
+@media (min-width: 1700px) {
+  .adventure-reader-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

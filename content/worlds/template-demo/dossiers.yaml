@@ -1,0 +1,99 @@
+schemaVersion: 1
+dossiers:
+  - schemaVersion: 1
+    characterId: protagonist-demo
+    sourceLoreId: lore-protagonist
+    displayName: 旅行者
+    roleLabel: 玩家主角
+    initiallyUnlocked: true
+    attitudeWeights: {}
+    sections:
+      - {
+          id: basic,
+          title: 基础信息,
+          content: 由玩家扮演的旅行者。,
+          sourceHeadings: [基础信息],
+          unlock: { encounterRequired: false },
+        }
+      - {
+          id: personality,
+          title: 性格,
+          content: 性格由玩家行动决定。,
+          sourceHeadings: [性格],
+          unlock: { encounterRequired: false },
+        }
+      - {
+          id: preferences,
+          title: 偏好,
+          content: 尚未设定。,
+          sourceHeadings: [偏好],
+          unlock: { encounterRequired: false },
+        }
+      - {
+          id: background,
+          title: 背景,
+          content: 背景由新世界观补充。,
+          sourceHeadings: [背景],
+          unlock: { encounterRequired: false },
+        }
+      - {
+          id: story,
+          title: 角色故事,
+          content: 旅程从这里开始。,
+          sourceHeadings: [角色故事],
+          unlock: { encounterRequired: false },
+        }
+    preferences: []
+    telex: { available: false }
+  - schemaVersion: 1
+    characterId: npc-guide
+    sourceLoreId: lore-guide
+    displayName: 引导员
+    roleLabel: 区域引导员
+    initiallyUnlocked: true
+    attitudeWeights: { privateTrust: 1, boundaryRespect: 1 }
+    sections:
+      - {
+          id: basic,
+          title: 基础信息,
+          content: 熟悉示例区域的引导员。,
+          sourceHeadings: [基础信息],
+          unlock: { encounterRequired: false },
+        }
+      - {
+          id: personality,
+          title: 性格,
+          content: 清晰、克制、重视记录。,
+          sourceHeadings: [性格],
+          unlock: { encounterRequired: false },
+        }
+      - {
+          id: preferences,
+          title: 偏好,
+          content: 喜欢准确的信息。,
+          sourceHeadings: [偏好],
+          unlock: { encounterRequired: false },
+        }
+      - {
+          id: background,
+          title: 背景,
+          content: 曾负责整理区域档案。,
+          sourceHeadings: [背景],
+          unlock: { encounterRequired: false },
+        }
+      - {
+          id: story,
+          title: 角色故事,
+          content: 试着帮助每一位访客找到自己的方向。,
+          sourceHeadings: [角色故事],
+          unlock: { encounterRequired: false },
+        }
+    preferences: []
+    telex:
+      available: true
+      number: DEMO-001
+      stationName: 核心大厅通信终端
+      minimumTrust: 0
+      responseDelayMin: 0
+      responseDelayMax: 1
+      responseStyle: 简洁、清楚、先确认事实

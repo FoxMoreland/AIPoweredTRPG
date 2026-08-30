@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "useUnknownInCatchVariables": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@aipowered-trpg/domain": ["packages/domain/src/index.ts"],
+      "@aipowered-trpg/ai": ["packages/ai/src/index.ts"],
+      "@aipowered-trpg/database": ["packages/database/src/index.ts"],
+      "@aipowered-trpg/memory": ["packages/memory/src/index.ts"],
+      "@aipowered-trpg/content": ["packages/content/src/index.ts"]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+schemaVersion: 1
+characters:
+  - schemaVersion: 1
+    characterId: protagonist-id
+    displayName: 待填写主角
+    aliases: [主角]
+    tier: core
+    profileLevel: full
+    status: active
+    gender: 未设定
+    age: null
+    ageText: null
+    occupation: 待填写身份
+    socialClass: ''
+    factionIds: []
+    initialLocationId: opening-location
+    publicSummary: 由玩家扮演的主角。
+    performance:
+      speechRegister: 由玩家决定
+      sentenceRhythm: 由玩家决定
+      vocabularyMarkers: []
+      verbalTics: []
+      behaviorAnchors: [根据玩家输入行动]
+      motivationAnchors: [完成自己的目标]
+      forbiddenPatterns: [替玩家决定关键行动]
+      exampleLines: []
+    dossierCharacterId: null
+    sourceLoreIds: []

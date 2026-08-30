@@ -1,0 +1,59 @@
+schemaVersion: 2
+id: replace-with-campaign-id
+title: 待填写战役名称
+summary: 待填写战役摘要
+worldId: replace-with-world-id
+entrySceneId: opening-scene
+chapterId: opening-chapter
+protagonist:
+  id: protagonist-id
+  type: character
+  name: 待填写主角
+  locationId: opening-location
+  attributes: {}
+  conditions: []
+entities: []
+initialQuests: []
+relationshipTargets: []
+initialFacts: []
+initialKnowledge: []
+areas:
+  - id: starter-area
+    name: 待填写区域
+    aliases: []
+    initiallyOpen: true
+locations:
+  - id: opening-location
+    name: 待填写地点
+    aliases: []
+    scale: venue
+    type: place
+    parentLocationId: null
+    areaId: starter-area
+    isGate: true
+    ownerCharacterIds: []
+    description: 待填写地点说明
+    initiallyKnown: true
+    connections: []
+    defaultParticipantIds: [protagonist-id]
+    requiredLoreIds: []
+    facilities: []
+    telexTerminal: false
+storyNodes:
+  - id: opening-scene
+    title: 待填写开场机会
+    objective: 待填写非阻断目标
+    locationIds: [opening-location]
+    participantIds: [protagonist-id]
+    completionConditions: [{ type: input_any, keywords: [开始] }]
+scenes:
+  - id: opening-scene
+    title: 待填写开场
+    locationId: opening-location
+    objective: 待填写场景目标
+    participantIds: [protagonist-id]
+    requiredLoreIds: []
+    advanceAtTurn: 0
+    nextSceneId: null
+    telexTerminal: false
+    initiativeContactIds: []

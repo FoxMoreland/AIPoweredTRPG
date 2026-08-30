@@ -1,0 +1,115 @@
+schemaVersion: 2
+id: template-demo-campaign
+title: 示例行动
+summary: 在一个小型区域网络中验证探索、人物关系与通信。
+worldId: template-demo
+entrySceneId: demo-opening
+chapterId: demo-chapter
+protagonist:
+  id: protagonist-demo
+  type: character
+  name: 旅行者
+  locationId: demo-hub
+  attributes: {}
+  conditions: []
+entities:
+  - id: npc-guide
+    type: character
+    name: 引导员
+    locationId: demo-hub
+    attributes: {}
+    conditions: []
+initialQuests: []
+relationshipTargets: [npc-guide]
+initialFacts: []
+initialKnowledge: [lore-world-rule]
+areas:
+  - id: demo-area
+    name: 示例区域
+    aliases: [中心区]
+    initiallyOpen: true
+locations:
+  - id: demo-gate
+    name: 区域门户
+    aliases: [入口]
+    scale: venue
+    type: gate
+    parentLocationId: null
+    areaId: demo-area
+    isGate: true
+    ownerCharacterIds: []
+    description: 连接示例区域与未来区域的门户。
+    facilities: []
+    initiallyKnown: true
+    connections: []
+    defaultParticipantIds: [protagonist-demo]
+    requiredLoreIds: []
+    telexTerminal: false
+  - id: demo-hub
+    name: 核心大厅
+    aliases: [大厅]
+    scale: venue
+    type: room
+    parentLocationId: null
+    areaId: demo-area
+    isGate: false
+    ownerCharacterIds: []
+    description: 区域内人物交换信息与安排行动的公共大厅。
+    facilities: [通信终端]
+    initiallyKnown: true
+    connections: []
+    defaultParticipantIds: [protagonist-demo, npc-guide]
+    requiredLoreIds: []
+    telexTerminal: true
+  - id: demo-archive
+    name: 资料室
+    aliases: [档案室]
+    scale: room
+    type: room
+    parentLocationId: demo-hub
+    areaId: demo-area
+    isGate: false
+    ownerCharacterIds: [protagonist-demo]
+    description: 保存区域记录的安静资料室。
+    facilities: [档案柜]
+    initiallyKnown: true
+    connections: []
+    defaultParticipantIds: [protagonist-demo]
+    requiredLoreIds: []
+    telexTerminal: false
+storyNodes:
+  - id: demo-opening
+    title: 熟悉区域
+    objective: 探索核心大厅并与引导员交谈。
+    locationIds: [demo-hub]
+    participantIds: [protagonist-demo, npc-guide]
+    requiredLoreIds: []
+    prerequisites: []
+    completionConditions:
+      - type: intent
+        intent: talk
+    nonBlocking: true
+    initiativeContactIds: [npc-guide]
+plotTasks:
+  - id: demo-main-task
+    track: mainline
+    title: 认识这片区域
+    objective: 与引导员建立联系。
+    summary: 通过一次交谈了解示例区域的基本规则。
+    storyNodeId: demo-opening
+    prerequisiteTaskIds: []
+    completionConditions:
+      - type: intent
+        intent: talk
+    requiredLoreIds: []
+scenes:
+  - id: demo-opening
+    title: 示例区域入口
+    locationId: demo-hub
+    objective: 观察环境并决定下一步行动。
+    participantIds: [protagonist-demo, npc-guide]
+    requiredLoreIds: []
+    advanceAtTurn: 0
+    nextSceneId: null
+    telexTerminal: true
+    initiativeContactIds: [npc-guide]

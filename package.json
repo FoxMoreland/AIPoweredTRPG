@@ -1,0 +1,50 @@
+{
+  "name": "aipowered-trpg",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.15.0",
+  "engines": {
+    "node": ">=22.12.0 <25",
+    "pnpm": ">=10"
+  },
+  "scripts": {
+    "dev": "concurrently --kill-others --names server,web --prefix-colors blue,magenta \"pnpm --filter @aipowered-trpg/server dev\" \"pnpm --filter @aipowered-trpg/web dev\"",
+    "build": "pnpm -r --sort run build",
+    "start": "pnpm --filter @aipowered-trpg/server start",
+    "lint": "eslint . --max-warnings=0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "pnpm -r --sort run typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "tsx template-e2e/run.ts",
+    "content:validate": "pnpm --filter @aipowered-trpg/content validate",
+    "db:generate": "pnpm --filter @aipowered-trpg/database db:generate",
+    "db:migrate": "pnpm --filter @aipowered-trpg/server db:migrate",
+    "security:check": "pnpm audit --prod",
+    "data:diagnose": "pnpm --filter @aipowered-trpg/server data:diagnose",
+    "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm test && pnpm content:validate && pnpm build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.10.1",
+    "@vitest/coverage-v8": "^4.0.14",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "jsdom": "^27.2.0",
+    "prettier": "^3.7.4",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.48.1",
+    "vitest": "^4.0.14"
+  }
+}

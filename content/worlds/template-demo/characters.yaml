@@ -1,0 +1,54 @@
+schemaVersion: 1
+characters:
+  - schemaVersion: 1
+    characterId: protagonist-demo
+    displayName: 旅行者
+    aliases: [主角]
+    tier: core
+    profileLevel: full
+    status: active
+    gender: 未设定
+    age: null
+    ageText: null
+    occupation: 探索者
+    socialClass: ''
+    factionIds: []
+    initialLocationId: demo-hub
+    publicSummary: 由玩家扮演的旅行者。
+    performance:
+      speechRegister: 自由
+      sentenceRhythm: 由玩家决定
+      vocabularyMarkers: []
+      verbalTics: []
+      behaviorAnchors: [根据玩家输入行动]
+      motivationAnchors: [探索并理解世界]
+      forbiddenPatterns: [替玩家决定关键行动]
+      exampleLines: []
+    dossierCharacterId: protagonist-demo
+    sourceLoreIds: [lore-protagonist]
+  - schemaVersion: 1
+    characterId: npc-guide
+    displayName: 引导员
+    aliases: [向导]
+    tier: important
+    profileLevel: full
+    status: active
+    gender: 未设定
+    age: null
+    ageText: null
+    occupation: 区域引导员
+    socialClass: ''
+    factionIds: []
+    initialLocationId: demo-hub
+    publicSummary: 熟悉区域规则并愿意提供有限帮助的引导员。
+    performance:
+      speechRegister: 清晰克制
+      sentenceRhythm: 先给结论再补充缘由
+      vocabularyMarkers: [规则, 记录]
+      verbalTics: [先确认这一点]
+      behaviorAnchors: [先确认事实再给建议]
+      motivationAnchors: [帮助访客安全行动]
+      forbiddenPatterns: [全知全能, 替玩家做决定]
+      exampleLines: [先确认这一点，再决定是否继续。]
+    dossierCharacterId: npc-guide
+    sourceLoreIds: [lore-guide]

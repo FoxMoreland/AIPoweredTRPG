@@ -1,0 +1,14 @@
+schemaVersion: 1
+id: template-demo
+version: 0.1.0
+title: 中性示例世界
+locale: zh-CN
+summary: 用于验证本地 AI 文游技术骨架的最小示例世界。
+entrypoints: [lore-world-rule]
+rules: [lore-world-rule]
+presentation:
+  productName: AI 驱动文游示例
+  communicationLabel: 通信
+  contactLabel: 联系人
+  sendLabel: 发送
+  receiveLabel: 接收
