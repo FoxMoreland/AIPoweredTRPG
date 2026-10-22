@@ -1,5 +1,9 @@
 # 开发指导
 
+## QQ 多人开发入口
+
+当前分支的阶段目标、世界包并行维护、知识库分工、GM 配置及 AstrBot 插件通信约定见 [正式开发手册](QQ_MULTIPLAYER_MANUAL.md)。实施多人改造时保持旧单人 API、`GameStateV5` 和固定归档回归；新能力以明确的 Schema、权限和迁移新增。手册中的拟新增接口与配置不是当前已实现能力。
+
 ## 时间线安全规则
 
 - 所有会影响叙事上下文的回合派生数据必须在检查点封存前完成，或以失败待重试任务进入同一检查点。
@@ -23,8 +27,7 @@
 
 ## 多模型配置
 
-活动模型方案必须包含 `intent`、`retrieval`、`soft_rules`、`director`、`narrative`、`continuity`、
-`intent`、`retrieval`、`soft_rules`、`director`、`narrative`、`continuity`、`story_coverage`、`memory_extraction`、`memory_compression`、`correspondence`、`npc`、`npc_voice`、`location`、`todo_resolution` 和 `todo_recall` 共十五个职责；除叙事外十四个职责使用结构化输出。回合代码通过 `ModelProviderRegistry.providerFor(role)`
+活动模型方案必须包含 `intent`、`retrieval`、`soft_rules`、`director`、`narrative`、`continuity`、`story_coverage`、`memory_extraction`、`memory_compression`、`correspondence`、`npc`、`npc_voice`、`location`、`todo_resolution` 和 `todo_recall` 共十五个职责；除叙事外十四个职责使用结构化输出。回合代码通过 `ModelProviderRegistry.providerFor(role)`
 取得适配器，不直接读取配置文件。方案读取接口只返回密钥是否已配置和固定掩码；更新时省略 API Key 表示
 保留原值。没有活动方案时才允许使用旧 `AI_*` 环境变量后备。
 

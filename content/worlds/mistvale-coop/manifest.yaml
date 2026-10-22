@@ -1,0 +1,19 @@
+schemaVersion: 1
+id: mistvale-coop
+version: 0.1.0
+title: 岚灯镇：雾谷来信
+locale: zh-CN
+summary: 面向QQ群异步协作的轻奇幻边境小镇内容示例；多人角色、规则执行和QQ桥接仍待接入。
+entrypoints:
+  - lore-mv-world
+  - lore-mv-collaborators
+rules:
+  - lore-mv-rule-boundaries
+  - lore-mv-rule-travel
+  - lore-mv-rule-consent
+presentation:
+  productName: 岚灯镇：雾谷来信
+  communicationLabel: 书信
+  contactLabel: 联络人
+  sendLabel: 寄送
+  receiveLabel: 收件

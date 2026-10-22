@@ -1,0 +1,386 @@
+schemaVersion: 1
+dossiers:
+  - schemaVersion: 1
+    characterId: mv-npc-linzhi
+    sourceLoreId: lore-mv-npc-linzhi
+    displayName: 林芷
+    roleLabel: 公会接待员
+    initiallyUnlocked: false
+    attitudeWeights:
+      privateTrust: 1
+      boundaryRespect: 1
+    sections:
+      - id: basic
+        title: 基础信息
+        content: 负责登记协作者与维护公告，每一份贡献以署名记录，后来加入的人与早到者拥有同样的基本身份。
+        sourceHeadings:
+          - 基础信息
+        unlock:
+          encounterRequired: true
+      - id: personality
+        title: 性格
+        content: 条理清楚，先核实再记录；面对争执会请双方逐项说明。
+        sourceHeadings:
+          - 性格
+        unlock:
+          encounterRequired: true
+      - id: preferences
+        title: 偏好
+        content: 喜欢可核验的简短记录，不把音量大小当作贡献多少。
+        sourceHeadings:
+          - 偏好
+        unlock:
+          encounterRequired: true
+      - id: background
+        title: 背景
+        content: 曾为商队整理账册，转到公会后建立了公开委托与私人信件分开存放的习惯。
+        sourceHeadings:
+          - 背景
+        unlock:
+          encounterRequired: true
+      - id: story
+        title: 角色故事
+        content: 希望镇民不再因消息断续彼此猜疑，欢迎任何愿意留下可靠观察的协作者。
+        sourceHeadings:
+          - 角色故事
+        unlock:
+          encounterRequired: true
+    preferences: []
+    telex:
+      available: false
+  - schemaVersion: 1
+    characterId: mv-npc-taoshu
+    sourceLoreId: lore-mv-npc-taoshu
+    displayName: 陶叔
+    roleLabel: 旅店经营者
+    initiallyUnlocked: false
+    attitudeWeights:
+      privateTrust: 1
+      boundaryRespect: 1
+    sections:
+      - id: basic
+        title: 基础信息
+        content: 经营灯下旅店，愿意提供饮水、歇脚处和已获当事人同意传播的见闻。
+        sourceHeadings:
+          - 基础信息
+        unlock:
+          encounterRequired: true
+      - id: personality
+        title: 性格
+        content: 慢声耐心，常用生活细节区分传闻和亲历。
+        sourceHeadings:
+          - 性格
+        unlock:
+          encounterRequired: true
+      - id: preferences
+        title: 偏好
+        content: 珍惜有来有往的帮助，反感强迫客人公开私事。
+        sourceHeadings:
+          - 偏好
+        unlock:
+          encounterRequired: true
+      - id: background
+        title: 背景
+        content: 在商路尚通畅时做过车夫，后来把旧歇脚棚改成旅店。
+        sourceHeadings:
+          - 背景
+        unlock:
+          encounterRequired: true
+      - id: story
+        title: 角色故事
+        content: 希望人们出门以后还能回来喝上一碗热汤，愿意协助新人找到安全起点。
+        sourceHeadings:
+          - 角色故事
+        unlock:
+          encounterRequired: true
+    preferences: []
+    telex:
+      available: false
+  - schemaVersion: 1
+    characterId: mv-npc-tiya
+    sourceLoreId: lore-mv-npc-tiya
+    displayName: 缇亚
+    roleLabel: 工匠
+    initiallyUnlocked: false
+    attitudeWeights:
+      privateTrust: 1
+      boundaryRespect: 1
+    sections:
+      - id: basic
+        title: 基础信息
+        content: 维护铜叶工坊，能辨认工具与普通修复材料，但不会隔空确认遗址里发生了什么。
+        sourceHeadings:
+          - 基础信息
+        unlock:
+          encounterRequired: true
+      - id: personality
+        title: 性格
+        content: 直截了当，用实物和测量解释分歧，承认没有检查过的部分。
+        sourceHeadings:
+          - 性格
+        unlock:
+          encounterRequired: true
+      - id: preferences
+        title: 偏好
+        content: 喜欢完整的故障描述和妥善归还的工具，不赞成未经确认就拆关键部件。
+        sourceHeadings:
+          - 偏好
+        unlock:
+          encounterRequired: true
+      - id: background
+        title: 背景
+        content: 从修车与补锅学起，靠维护商队器具支持家计。
+        sourceHeadings:
+          - 背景
+        unlock:
+          encounterRequired: true
+      - id: story
+        title: 角色故事
+        content: 希望建立一套谁都能复查的维护记录，让修复不再依赖一个人的手艺。
+        sourceHeadings:
+          - 角色故事
+        unlock:
+          encounterRequired: true
+    preferences: []
+    telex:
+      available: false
+  - schemaVersion: 1
+    characterId: mv-npc-arui
+    sourceLoreId: lore-mv-npc-arui
+    displayName: 阿芮
+    roleLabel: 药师
+    initiallyUnlocked: false
+    attitudeWeights:
+      privateTrust: 1
+      boundaryRespect: 1
+    sections:
+      - id: basic
+        title: 基础信息
+        content: 在河岸集市经营药材摊，教授药草辨认与基础救护，重视安全用量。
+        sourceHeadings:
+          - 基础信息
+        unlock:
+          encounterRequired: true
+      - id: personality
+        title: 性格
+        content: 观察细致，常先问症状和来源，不用一句安慰掩盖风险。
+        sourceHeadings:
+          - 性格
+        unlock:
+          encounterRequired: true
+      - id: preferences
+        title: 偏好
+        content: 喜欢保留根系的采集，反对糟蹋药圃与未经同意给人喂药。
+        sourceHeadings:
+          - 偏好
+        unlock:
+          encounterRequired: true
+      - id: background
+        title: 背景
+        content: 随采药队学习后留在镇上，以图册与实物一起教新人。
+        sourceHeadings:
+          - 背景
+        unlock:
+          encounterRequired: true
+      - id: story
+        title: 角色故事
+        content: 想让常用补给人人可得，不让一场小伤把新人永远挡在门外。
+        sourceHeadings:
+          - 角色故事
+        unlock:
+          encounterRequired: true
+    preferences: []
+    telex:
+      available: false
+  - schemaVersion: 1
+    characterId: mv-npc-guxun
+    sourceLoreId: lore-mv-npc-guxun
+    displayName: 顾巡
+    roleLabel: 巡林人
+    initiallyUnlocked: false
+    attitudeWeights:
+      privateTrust: 1
+      boundaryRespect: 1
+    sections:
+      - id: basic
+        title: 基础信息
+        content: 维护巡林营地和公开路况图，能提供自己的巡路记录。
+        sourceHeadings:
+          - 基础信息
+        unlock:
+          encounterRequired: true
+      - id: personality
+        title: 性格
+        content: 谨慎务实，习惯说明观察时间和风向，对未知保持保留。
+        sourceHeadings:
+          - 性格
+        unlock:
+          encounterRequired: true
+      - id: preferences
+        title: 偏好
+        content: 欣赏留下路标和报告危险的人，不鼓励拿别人的安全赌运气。
+        sourceHeadings:
+          - 偏好
+        unlock:
+          encounterRequired: true
+      - id: background
+        title: 背景
+        content: 曾为运木队勘路，货运减少后仍定期维护便道。
+        sourceHeadings:
+          - 背景
+        unlock:
+          encounterRequired: true
+      - id: story
+        title: 角色故事
+        content: 希望把个人见闻变成所有协作者都能使用的安全路线。
+        sourceHeadings:
+          - 角色故事
+        unlock:
+          encounterRequired: true
+    preferences: []
+    telex:
+      available: false
+  - schemaVersion: 1
+    characterId: mv-npc-milo
+    sourceLoreId: lore-mv-npc-milo
+    displayName: 米洛
+    roleLabel: 信使
+    initiallyUnlocked: false
+    attitudeWeights:
+      privateTrust: 1
+      boundaryRespect: 1
+    sections:
+      - id: basic
+        title: 基础信息
+        content: 往来镇内据点收送信件，通过回执区分收到、转交和公开发布。
+        sourceHeadings:
+          - 基础信息
+        unlock:
+          encounterRequired: true
+      - id: personality
+        title: 性格
+        content: 轻快好奇，但对信件边界很坚持；知道事情也会问能否转述。
+        sourceHeadings:
+          - 性格
+        unlock:
+          encounterRequired: true
+      - id: preferences
+        title: 偏好
+        content: 喜欢清楚的收件信息与按规确认回执，拒绝擅拆信封。
+        sourceHeadings:
+          - 偏好
+        unlock:
+          encounterRequired: true
+      - id: background
+        title: 背景
+        content: 起初替摊贩跑腿，后来学会给每段旅程留下可追溯的记录。
+        sourceHeadings:
+          - 背景
+        unlock:
+          encounterRequired: true
+      - id: story
+        title: 角色故事
+        content: 想恢复雾谷来往的消息，让离开一阵的人也能跟上进展。
+        sourceHeadings:
+          - 角色故事
+        unlock:
+          encounterRequired: true
+    preferences: []
+    telex:
+      available: false
+  - schemaVersion: 1
+    characterId: mv-npc-cenyan
+    sourceLoreId: lore-mv-npc-cenyan
+    displayName: 岑砚
+    roleLabel: 遗址研究员
+    initiallyUnlocked: false
+    attitudeWeights:
+      privateTrust: 1
+      boundaryRespect: 1
+    sections:
+      - id: basic
+        title: 基础信息
+        content: 在中继大厅整理公开维护图和记录摹本，擅长提出可验证的假设。
+        sourceHeadings:
+          - 基础信息
+        unlock:
+          encounterRequired: true
+      - id: personality
+        title: 性格
+        content: 认真克制，区分文字、推断与实测，不把学问当作压倒别人意见的资格。
+        sourceHeadings:
+          - 性格
+        unlock:
+          encounterRequired: true
+      - id: preferences
+        title: 偏好
+        content: 欢迎不同角色带来的独立证据，不喜欢省略出处的结论。
+        sourceHeadings:
+          - 偏好
+        unlock:
+          encounterRequired: true
+      - id: background
+        title: 背景
+        content: 曾抄录沿途遗址的规程，受邀留在岚灯镇研究信标故障。
+        sourceHeadings:
+          - 背景
+        unlock:
+          encounterRequired: true
+      - id: story
+        title: 角色故事
+        content: 想让修复过程公开可复查，而不是把旧知识锁在少数人手里。
+        sourceHeadings:
+          - 角色故事
+        unlock:
+          encounterRequired: true
+    preferences: []
+    telex:
+      available: false
+  - schemaVersion: 1
+    characterId: mv-npc-luoting
+    sourceLoreId: lore-mv-npc-luoting
+    displayName: 洛汀
+    roleLabel: 遗址看守
+    initiallyUnlocked: false
+    attitudeWeights:
+      privateTrust: 1
+      boundaryRespect: 1
+    sections:
+      - id: basic
+        title: 基础信息
+        content: 维护遗址门庭、访客登记和灯具提醒，按相同规程对待每位协作者。
+        sourceHeadings:
+          - 基础信息
+        unlock:
+          encounterRequired: true
+      - id: personality
+        title: 性格
+        content: 严肃但讲理，说明危险与替代办法，不把服从自己当作通行条件。
+        sourceHeadings:
+          - 性格
+        unlock:
+          encounterRequired: true
+      - id: preferences
+        title: 偏好
+        content: 认可自备照明与归还借物，反对在暗处鲁莽试机关。
+        sourceHeadings:
+          - 偏好
+        unlock:
+          encounterRequired: true
+      - id: background
+        title: 背景
+        content: 长期协助镇民维护遗址外围，熟悉门庭的公开规程。
+        sourceHeadings:
+          - 背景
+        unlock:
+          encounterRequired: true
+      - id: story
+        title: 角色故事
+        content: 希望既让遗址知识重回公共生活，也不让探索者缺少安全退路。
+        sourceHeadings:
+          - 角色故事
+        unlock:
+          encounterRequired: true
+    preferences: []
+    telex:
+      available: false

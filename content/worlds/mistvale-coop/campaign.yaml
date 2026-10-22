@@ -1,0 +1,616 @@
+schemaVersion: 2
+id: mistvale-coop-campaign
+title: 岚灯镇：雾谷来信
+summary: 从公会大厅阅读公开委托开始，按个人兴趣探索镇区、林地与遗址。本包已完成内容设计；独立多人角色、道具效果、2d6与奖励待Phase 1–3接入，当前兼容观察位不能模拟全群游戏。
+worldId: mistvale-coop
+entrySceneId: mv-node-arrival
+chapterId: mv-chapter-signal
+protagonist:
+  id: mv-preview-actor
+  type: character
+  name: 协作者（兼容观察位）
+  locationId: mv-guild-hall
+  attributes: {}
+  conditions: []
+entities:
+  - id: mv-npc-linzhi
+    type: character
+    name: 林芷
+    locationId: mv-guild-hall
+    attributes: {}
+    conditions: []
+  - id: mv-npc-taoshu
+    type: character
+    name: 陶叔
+    locationId: mv-inn
+    attributes: {}
+    conditions: []
+  - id: mv-npc-tiya
+    type: character
+    name: 缇亚
+    locationId: mv-workshop
+    attributes: {}
+    conditions: []
+  - id: mv-npc-arui
+    type: character
+    name: 阿芮
+    locationId: mv-market
+    attributes: {}
+    conditions: []
+  - id: mv-npc-guxun
+    type: character
+    name: 顾巡
+    locationId: mv-forest-camp
+    attributes: {}
+    conditions: []
+  - id: mv-npc-milo
+    type: character
+    name: 米洛
+    locationId: mv-market
+    attributes: {}
+    conditions: []
+  - id: mv-npc-cenyan
+    type: character
+    name: 岑砚
+    locationId: mv-relay-hall
+    attributes: {}
+    conditions: []
+  - id: mv-npc-luoting
+    type: character
+    name: 洛汀
+    locationId: mv-ruin-gate
+    attributes: {}
+    conditions: []
+initialQuests: []
+relationshipTargets:
+  - mv-npc-linzhi
+  - mv-npc-taoshu
+  - mv-npc-tiya
+  - mv-npc-arui
+  - mv-npc-guxun
+  - mv-npc-milo
+  - mv-npc-cenyan
+  - mv-npc-luoting
+initialFacts:
+  - 岚灯镇信标通信断续，公开招募协作者调查与修复。
+  - 没有唯一被选中的访客；镇内据点向所有协作者开放。
+initialKnowledge:
+  - lore-mv-world
+  - lore-mv-collaborators
+  - lore-mv-rule-boundaries
+  - lore-mv-rule-travel
+  - lore-mv-rule-consent
+areas:
+  - id: mv-town
+    name: 岚灯镇
+    aliases:
+      - 镇区
+    initiallyOpen: true
+  - id: mv-forest
+    name: 雾松林地
+    aliases:
+      - 雾松林
+    initiallyOpen: true
+  - id: mv-ruins
+    name: 旧信标遗址
+    aliases:
+      - 信标遗址
+    initiallyOpen: true
+locations:
+  - id: mv-guild-hall
+    name: 公会大厅
+    areaId: mv-town
+    isGate: false
+    scale: venue
+    type: place
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 木梁大厅的公告栏按“新到访客、当前委托、已核实进展”分栏。长桌不设主位，每位协作者都能留下署名记录。
+    facilities:
+      - 公告栏
+      - 登记桌
+      - 公共信箱
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-inn
+        travelTurns: 1
+        conditions: []
+      - toLocationId: mv-workshop
+        travelTurns: 1
+        conditions: []
+      - toLocationId: mv-market
+        travelTurns: 1
+        conditions: []
+      - toLocationId: mv-town-gate
+        travelTurns: 1
+        conditions: []
+    defaultParticipantIds:
+      - mv-npc-linzhi
+    requiredLoreIds:
+      - lore-mv-guild-hall
+    telexTerminal: true
+  - id: mv-inn
+    name: 灯下旅店
+    areaId: mv-town
+    isGate: false
+    scale: venue
+    type: place
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 窗边铜灯照着一张旧商路图。住客可单独来去，陶叔把听来的传闻与亲眼见到的事分开记在柜台小册上。
+    facilities:
+      - 炉边座位
+      - 客房
+      - 饮水与休整区
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-guild-hall
+        travelTurns: 1
+        conditions: []
+    defaultParticipantIds:
+      - mv-npc-taoshu
+    requiredLoreIds:
+      - lore-mv-inn
+    telexTerminal: false
+  - id: mv-workshop
+    name: 铜叶工坊
+    areaId: mv-town
+    isGate: false
+    scale: venue
+    type: place
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 屋檐下晾着铜叶形的风向片，工作台摆有线轴与旧图样。材料架按提交批次挂牌，避免把共同项目当作某个人的私产。
+    facilities:
+      - 工作台
+      - 材料寄存架
+      - 固定价工具柜
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-guild-hall
+        travelTurns: 1
+        conditions: []
+    defaultParticipantIds:
+      - mv-npc-tiya
+    requiredLoreIds:
+      - lore-mv-workshop
+    telexTerminal: false
+  - id: mv-market
+    name: 河岸集市
+    areaId: mv-town
+    isGate: false
+    scale: venue
+    type: place
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 河岸石阶连着几排布篷。药草、干粮和送达的信件各有清单；信件内容由收件人决定是否公开。
+    facilities:
+      - 药材摊
+      - 路粮铺
+      - 商队告示
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-guild-hall
+        travelTurns: 1
+        conditions: []
+    defaultParticipantIds:
+      - mv-npc-arui
+      - mv-npc-milo
+    requiredLoreIds:
+      - lore-mv-market
+    telexTerminal: false
+  - id: mv-town-gate
+    name: 北门岗亭
+    areaId: mv-town
+    isGate: true
+    scale: venue
+    type: gate
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 岗亭的路况牌记着最近一次巡路时间。镇门不会要求访客先完成某条主线；离开前可以核对道路情况。
+    facilities:
+      - 路况牌
+      - 灯架
+      - 通向巡林营地的路标
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-guild-hall
+        travelTurns: 1
+        conditions: []
+      - toLocationId: mv-forest-camp
+        travelTurns: 1
+        conditions: []
+    defaultParticipantIds: []
+    requiredLoreIds:
+      - lore-mv-town-gate
+    telexTerminal: false
+  - id: mv-forest-camp
+    name: 巡林营地
+    areaId: mv-forest
+    isGate: true
+    scale: venue
+    type: gate
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 营地搭在雾线之外的高地，图钉标出已知路线。顾巡欢迎后来者补充可靠观察，不要求同行者一直留队。
+    facilities:
+      - 遮雨棚
+      - 公开巡路图
+      - 安全休整区
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-town-gate
+        travelTurns: 1
+        conditions: []
+      - toLocationId: mv-logging-yard
+        travelTurns: 1
+        conditions: []
+      - toLocationId: mv-herb-slope
+        travelTurns: 1
+        conditions: []
+      - toLocationId: mv-bridge-outpost
+        travelTurns: 1
+        conditions: []
+    defaultParticipantIds:
+      - mv-npc-guxun
+    requiredLoreIds:
+      - lore-mv-forest-camp
+    telexTerminal: false
+  - id: mv-logging-yard
+    name: 旧伐木场
+    areaId: mv-forest
+    isGate: false
+    scale: venue
+    type: place
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 停用木棚旁压着一辆陷入软泥的货车，辙印绕过倒木。堆放木料有旧镇务标记，取用应登记用途。
+    facilities:
+      - 木料堆
+      - 故障货车
+      - 拖曳痕迹
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-forest-camp
+        travelTurns: 1
+        conditions: []
+    defaultParticipantIds: []
+    requiredLoreIds:
+      - lore-mv-logging-yard
+    telexTerminal: false
+  - id: mv-herb-slope
+    name: 药草坡地
+    areaId: mv-forest
+    isGate: false
+    scale: venue
+    type: place
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 坡地背风，雾水停在锯齿叶片上。辨认牌写明不可连根采空，溪石上留有巡林人的刻度。
+    facilities:
+      - 辨认牌
+      - 浅溪
+      - 受保护的药圃
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-forest-camp
+        travelTurns: 1
+        conditions: []
+    defaultParticipantIds: []
+    requiredLoreIds:
+      - lore-mv-herb-slope
+    telexTerminal: false
+  - id: mv-bridge-outpost
+    name: 断桥前哨
+    areaId: mv-forest
+    isGate: true
+    scale: venue
+    type: gate
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 旧桥只剩石墩，旁边的便桥已由镇民加固。这里保存了历史称呼“断桥”，并非必须先做任务才可通行的关卡。
+    facilities:
+      - 已加固的便桥
+      - 绳桩
+      - 遗址方向路牌
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-forest-camp
+        travelTurns: 1
+        conditions: []
+      - toLocationId: mv-ruin-gate
+        travelTurns: 1
+        conditions: []
+    defaultParticipantIds: []
+    requiredLoreIds:
+      - lore-mv-bridge-outpost
+    telexTerminal: false
+  - id: mv-ruin-gate
+    name: 遗址门庭
+    areaId: mv-ruins
+    isGate: true
+    scale: venue
+    type: gate
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 风化门柱围出一处开阔前庭。洛汀维护访客登记与危险提醒；入口规程对所有协作者相同。
+    facilities:
+      - 访客登记石桌
+      - 公共规程碑
+      - 灯具借用架
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-bridge-outpost
+        travelTurns: 1
+        conditions: []
+      - toLocationId: mv-relay-hall
+        travelTurns: 1
+        conditions: []
+    defaultParticipantIds:
+      - mv-npc-luoting
+    requiredLoreIds:
+      - lore-mv-ruin-gate
+    telexTerminal: false
+  - id: mv-relay-hall
+    name: 中继大厅
+    areaId: mv-ruins
+    isGate: false
+    scale: venue
+    type: place
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 大厅中央的信标时明时暗，岑砚在外围架设观察绳。公开摹本可以阅读，但不等于已经查明故障原因。
+    facilities:
+      - 停机信标
+      - 公开维护图
+      - 记录摹本
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-ruin-gate
+        travelTurns: 1
+        conditions: []
+      - toLocationId: mv-cistern
+        travelTurns: 1
+        conditions:
+          - type: item
+            itemId: mv-item-lantern
+        blockedReason: 回廊台阶无自然光，请携带提灯；也可先查阅中继大厅公开摹本。
+    defaultParticipantIds:
+      - mv-npc-cenyan
+    requiredLoreIds:
+      - lore-mv-relay-hall
+    telexTerminal: true
+  - id: mv-cistern
+    name: 蓄水回廊
+    areaId: mv-ruins
+    isGate: false
+    scale: venue
+    type: place
+    parentLocationId: null
+    ownerCharacterIds: []
+    description: 回廊地势低，转角处看不见台阶。门边有灯具提醒；获得照明后可观察水位和旧刻痕。
+    facilities:
+      - 检修踏步
+      - 水位刻线
+      - 照明挂钩
+    initiallyKnown: true
+    connections:
+      - toLocationId: mv-relay-hall
+        travelTurns: 1
+        conditions: []
+    defaultParticipantIds: []
+    requiredLoreIds:
+      - lore-mv-cistern
+    telexTerminal: false
+storyNodes:
+  - id: mv-node-arrival
+    title: 初到岚灯镇
+    objective: 先登记，再从你感兴趣的一条公开委托开始；不必等所有人到齐。
+    locationIds:
+      - mv-guild-hall
+      - mv-inn
+      - mv-market
+    participantIds: &a1
+      - mv-npc-linzhi
+    requiredLoreIds:
+      - lore-mv-quest-arrival
+    prerequisites: []
+    completionConditions:
+      - type: flag
+        flag: mv-quest-arrival-completed
+        equals: true
+    nonBlocking: true
+    initiativeContactIds: []
+  - id: mv-node-beacon
+    title: 重亮信标
+    objective: 有人勘察，有人筹料，有人核对记录；后来者可以从公告接着做。
+    locationIds:
+      - mv-workshop
+      - mv-logging-yard
+      - mv-relay-hall
+      - mv-cistern
+    participantIds: &a2
+      - mv-npc-linzhi
+      - mv-npc-tiya
+      - mv-npc-cenyan
+      - mv-npc-luoting
+    requiredLoreIds:
+      - lore-mv-quest-beacon
+    prerequisites: []
+    completionConditions:
+      - type: flag
+        flag: mv-quest-beacon-completed
+        equals: true
+    nonBlocking: true
+    initiativeContactIds: []
+  - id: mv-node-sound
+    title: 林间异响
+    objective: 查清听见了什么，比先认定有什么更重要。
+    locationIds:
+      - mv-forest-camp
+      - mv-logging-yard
+    participantIds: &a3
+      - mv-npc-guxun
+    requiredLoreIds:
+      - lore-mv-quest-sound
+    prerequisites: []
+    completionConditions:
+      - type: flag
+        flag: mv-quest-sound-completed
+        equals: true
+    nonBlocking: true
+    initiativeContactIds: []
+  - id: mv-node-cart
+    title: 断路的货车
+    objective: 不必把整辆货车一次拖走；先记录，再选择能做的一步。
+    locationIds:
+      - mv-logging-yard
+      - mv-forest-camp
+      - mv-workshop
+    participantIds: &a4
+      - mv-npc-guxun
+      - mv-npc-tiya
+    requiredLoreIds:
+      - lore-mv-quest-cart
+    prerequisites: []
+    completionConditions:
+      - type: flag
+        flag: mv-quest-cart-completed
+        equals: true
+    nonBlocking: true
+    initiativeContactIds: []
+  - id: mv-node-ledger
+    title: 潮湿的旧账
+    objective: 空白可以保留，结论必须有出处。
+    locationIds:
+      - mv-guild-hall
+      - mv-logging-yard
+      - mv-relay-hall
+    participantIds: &a5
+      - mv-npc-linzhi
+      - mv-npc-cenyan
+    requiredLoreIds:
+      - lore-mv-quest-ledger
+    prerequisites: []
+    completionConditions:
+      - type: flag
+        flag: mv-quest-ledger-completed
+        equals: true
+    nonBlocking: true
+    initiativeContactIds: []
+  - id: mv-node-mail
+    title: 雾谷来信
+    objective: 送达与公开是两回事，别忘了回执。
+    locationIds:
+      - mv-market
+      - mv-guild-hall
+      - mv-inn
+    participantIds: &a6
+      - mv-npc-milo
+      - mv-npc-linzhi
+    requiredLoreIds:
+      - lore-mv-quest-mail
+    prerequisites: []
+    completionConditions:
+      - type: flag
+        flag: mv-quest-mail-completed
+        equals: true
+    nonBlocking: true
+    initiativeContactIds: []
+  - id: mv-node-supplies
+    title: 工坊补给
+    objective: 一份材料只记一笔，上一位留下的记录下一位看得懂。
+    locationIds:
+      - mv-workshop
+      - mv-logging-yard
+      - mv-guild-hall
+    participantIds: &a7
+      - mv-npc-tiya
+    requiredLoreIds:
+      - lore-mv-quest-supplies
+    prerequisites: []
+    completionConditions:
+      - type: flag
+        flag: mv-quest-supplies-completed
+        equals: true
+    nonBlocking: true
+    initiativeContactIds: []
+plotTasks: []
+scenes:
+  - id: mv-node-arrival
+    title: 初到岚灯镇
+    locationId: mv-guild-hall
+    objective: 先登记，再从你感兴趣的一条公开委托开始；不必等所有人到齐。
+    participantIds: *a1
+    requiredLoreIds:
+      - lore-mv-quest-arrival
+    advanceAtTurn: 0
+    nextSceneId: null
+    telexTerminal: true
+    initiativeContactIds: []
+  - id: mv-node-beacon
+    title: 重亮信标
+    locationId: mv-guild-hall
+    objective: 有人勘察，有人筹料，有人核对记录；后来者可以从公告接着做。
+    participantIds: *a2
+    requiredLoreIds:
+      - lore-mv-quest-beacon
+    advanceAtTurn: 0
+    nextSceneId: null
+    telexTerminal: true
+    initiativeContactIds: []
+  - id: mv-node-sound
+    title: 林间异响
+    locationId: mv-forest-camp
+    objective: 查清听见了什么，比先认定有什么更重要。
+    participantIds: *a3
+    requiredLoreIds:
+      - lore-mv-quest-sound
+    advanceAtTurn: 0
+    nextSceneId: null
+    telexTerminal: false
+    initiativeContactIds: []
+  - id: mv-node-cart
+    title: 断路的货车
+    locationId: mv-logging-yard
+    objective: 不必把整辆货车一次拖走；先记录，再选择能做的一步。
+    participantIds: *a4
+    requiredLoreIds:
+      - lore-mv-quest-cart
+    advanceAtTurn: 0
+    nextSceneId: null
+    telexTerminal: false
+    initiativeContactIds: []
+  - id: mv-node-ledger
+    title: 潮湿的旧账
+    locationId: mv-guild-hall
+    objective: 空白可以保留，结论必须有出处。
+    participantIds: *a5
+    requiredLoreIds:
+      - lore-mv-quest-ledger
+    advanceAtTurn: 0
+    nextSceneId: null
+    telexTerminal: true
+    initiativeContactIds: []
+  - id: mv-node-mail
+    title: 雾谷来信
+    locationId: mv-market
+    objective: 送达与公开是两回事，别忘了回执。
+    participantIds: *a6
+    requiredLoreIds:
+      - lore-mv-quest-mail
+    advanceAtTurn: 0
+    nextSceneId: null
+    telexTerminal: false
+    initiativeContactIds: []
+  - id: mv-node-supplies
+    title: 工坊补给
+    locationId: mv-workshop
+    objective: 一份材料只记一笔，上一位留下的记录下一位看得懂。
+    participantIds: *a7
+    requiredLoreIds:
+      - lore-mv-quest-supplies
+    advanceAtTurn: 0
+    nextSceneId: null
+    telexTerminal: false
+    initiativeContactIds: []

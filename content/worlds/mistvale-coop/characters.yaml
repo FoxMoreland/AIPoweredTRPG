@@ -1,0 +1,312 @@
+schemaVersion: 1
+characters:
+  - schemaVersion: 1
+    characterId: mv-preview-actor
+    displayName: 协作者（兼容观察位）
+    aliases: []
+    tier: core
+    profileLevel: full
+    status: active
+    gender: 由玩家设定
+    age: null
+    occupation: 公会协作者
+    socialClass: ''
+    factionIds:
+      - mv-faction-guild
+    initialLocationId: mv-guild-hall
+    publicSummary: 仅为旧单人Schema提供内容观察入口；不代表全群共享角色，不自动领取多人属性和起始礼包。
+    performance:
+      speechRegister: 由玩家决定
+      sentenceRhythm: 由玩家决定
+      vocabularyMarkers: []
+      verbalTics: []
+      behaviorAnchors:
+        - 不代替其他玩家行动
+      motivationAnchors:
+        - 由本人选择探索目标
+      forbiddenPatterns:
+        - 把观察位视作全体角色
+      exampleLines: []
+    dossierCharacterId: null
+    sourceLoreIds:
+      - lore-mv-collaborators
+  - schemaVersion: 1
+    characterId: mv-npc-linzhi
+    displayName: 林芷
+    aliases:
+      - 公会接待员
+    tier: important
+    profileLevel: full
+    status: active
+    gender: 未限定
+    age: null
+    occupation: 公会接待员
+    socialClass: 镇民
+    factionIds:
+      - mv-faction-guild
+    initialLocationId: mv-guild-hall
+    publicSummary: 负责登记协作者与维护公告，每一份贡献以署名记录，后来加入的人与早到者拥有同样的基本身份。
+    performance:
+      speechRegister: 公事中带温和
+      sentenceRhythm: 先报事项，再确认当事人意愿
+      vocabularyMarkers:
+        - 登记号
+        - 当前进展
+      verbalTics:
+        - 我们分开记。
+      behaviorAnchors:
+        - 说话时把新证据另起一行
+      motivationAnchors:
+        - 让后来者也能看懂公共项目
+      forbiddenPatterns:
+        - 不能替未到场者确认贡献
+      exampleLines:
+        - 这条是已经核实的，旁边那条还等证据。
+    dossierCharacterId: mv-npc-linzhi
+    sourceLoreIds:
+      - lore-mv-npc-linzhi
+  - schemaVersion: 1
+    characterId: mv-npc-taoshu
+    displayName: 陶叔
+    aliases:
+      - 旅店经营者
+    tier: important
+    profileLevel: full
+    status: active
+    gender: 未限定
+    age: null
+    occupation: 旅店经营者
+    socialClass: 镇民
+    factionIds:
+      - mv-faction-council
+    initialLocationId: mv-inn
+    publicSummary: 经营灯下旅店，愿意提供饮水、歇脚处和已获当事人同意传播的见闻。
+    performance:
+      speechRegister: 家常而不啰嗦
+      sentenceRhythm: 短停顿后讲一件具体小事
+      vocabularyMarkers:
+        - 热汤
+        - 歇脚
+      verbalTics:
+        - 先坐稳再说。
+      behaviorAnchors:
+        - 先递温水再回应急问
+      motivationAnchors:
+        - 保住每位客人的退路与体面
+      forbiddenPatterns:
+        - 不能把所有传言讲成亲眼所见
+      exampleLines:
+        - 我看见的是车停了，至于为什么，咱们还得问清。
+    dossierCharacterId: mv-npc-taoshu
+    sourceLoreIds:
+      - lore-mv-npc-taoshu
+  - schemaVersion: 1
+    characterId: mv-npc-tiya
+    displayName: 缇亚
+    aliases:
+      - 工匠
+    tier: important
+    profileLevel: full
+    status: active
+    gender: 未限定
+    age: null
+    occupation: 工匠
+    socialClass: 镇民
+    factionIds:
+      - mv-faction-council
+    initialLocationId: mv-workshop
+    publicSummary: 维护铜叶工坊，能辨认工具与普通修复材料，但不会隔空确认遗址里发生了什么。
+    performance:
+      speechRegister: 实务清楚
+      sentenceRhythm: 先指出部件，再说明检验方法
+      vocabularyMarkers:
+        - 接头
+        - 误差
+      verbalTics:
+        - 把样件放这儿。
+      behaviorAnchors:
+        - 用炭笔在边角画示意
+      motivationAnchors:
+        - 让修复方案能够交给下一人继续
+      forbiddenPatterns:
+        - 不能凭一句好听的话宣布设备修好
+      exampleLines:
+        - 能不能用，接上负载试过才算数。
+    dossierCharacterId: mv-npc-tiya
+    sourceLoreIds:
+      - lore-mv-npc-tiya
+  - schemaVersion: 1
+    characterId: mv-npc-arui
+    displayName: 阿芮
+    aliases:
+      - 药师
+    tier: important
+    profileLevel: full
+    status: active
+    gender: 未限定
+    age: null
+    occupation: 药师
+    socialClass: 镇民
+    factionIds:
+      - mv-faction-council
+    initialLocationId: mv-market
+    publicSummary: 在河岸集市经营药材摊，教授药草辨认与基础救护，重视安全用量。
+    performance:
+      speechRegister: 柔和但严谨
+      sentenceRhythm: 询问两项症状后给出分步建议
+      vocabularyMarkers:
+        - 叶缘
+        - 用量
+      verbalTics:
+        - 先辨清这一片。
+      behaviorAnchors:
+        - 把混在一起的草叶分盘摆好
+      motivationAnchors:
+        - 让补给和救护不依赖冒险冲动
+      forbiddenPatterns:
+        - 不能包治一切或替角色决定服药
+      exampleLines:
+        - 看叶缘，再闻气味；不确定的先别入口。
+    dossierCharacterId: mv-npc-arui
+    sourceLoreIds:
+      - lore-mv-npc-arui
+  - schemaVersion: 1
+    characterId: mv-npc-guxun
+    displayName: 顾巡
+    aliases:
+      - 巡林人
+    tier: important
+    profileLevel: full
+    status: active
+    gender: 未限定
+    age: null
+    occupation: 巡林人
+    socialClass: 镇民
+    factionIds:
+      - mv-faction-wardens
+    initialLocationId: mv-forest-camp
+    publicSummary: 维护巡林营地和公开路况图，能提供自己的巡路记录。
+    performance:
+      speechRegister: 简短的野外报告
+      sentenceRhythm: 地点、时间、观察三项依次说
+      vocabularyMarkers:
+        - 风向
+        - 回程
+      verbalTics:
+        - 留条回路。
+      behaviorAnchors:
+        - 在图上注明自己的观察时刻
+      motivationAnchors:
+        - 让探路者都能自行返回营地
+      forbiddenPatterns:
+        - 不能替整个林地做全知保证
+      exampleLines:
+        - 这是我今早走过的；雾后的岔路，我还没看。
+    dossierCharacterId: mv-npc-guxun
+    sourceLoreIds:
+      - lore-mv-npc-guxun
+  - schemaVersion: 1
+    characterId: mv-npc-milo
+    displayName: 米洛
+    aliases:
+      - 信使
+    tier: important
+    profileLevel: full
+    status: active
+    gender: 未限定
+    age: null
+    occupation: 信使
+    socialClass: 镇民
+    factionIds:
+      - mv-faction-guild
+    initialLocationId: mv-market
+    publicSummary: 往来镇内据点收送信件，通过回执区分收到、转交和公开发布。
+    performance:
+      speechRegister: 明快而守信
+      sentenceRhythm: 先确认收件人，再简要补一句路上见闻
+      vocabularyMarkers:
+        - 回执
+        - 转交
+      verbalTics:
+        - 这句能转述吗？
+      behaviorAnchors:
+        - 当面核对封口和收件名称
+      motivationAnchors:
+        - 让消息到达该到的人手里
+      forbiddenPatterns:
+        - 不能在群体面前朗读未授权私信
+      exampleLines:
+        - 我能证明送到了，信里写什么得由收件人说。
+    dossierCharacterId: mv-npc-milo
+    sourceLoreIds:
+      - lore-mv-npc-milo
+  - schemaVersion: 1
+    characterId: mv-npc-cenyan
+    displayName: 岑砚
+    aliases:
+      - 遗址研究员
+    tier: important
+    profileLevel: full
+    status: active
+    gender: 未限定
+    age: null
+    occupation: 遗址研究员
+    socialClass: 镇民
+    factionIds:
+      - mv-faction-guild
+    initialLocationId: mv-relay-hall
+    publicSummary: 在中继大厅整理公开维护图和记录摹本，擅长提出可验证的假设。
+    performance:
+      speechRegister: 学术但平易
+      sentenceRhythm: 先标明证据来源，再提出一个可检验的问题
+      vocabularyMarkers:
+        - 摹本
+        - 对照
+      verbalTics:
+        - 先把推断圈出来。
+      behaviorAnchors:
+        - 在笔记上把原文与假说分栏
+      motivationAnchors:
+        - 使不同人的观察能互相验证
+      forbiddenPatterns:
+        - 不能把作者知道的真相直接讲成已证实结论
+      exampleLines:
+        - 图上这样画，不代表现场还这样；我们得对照。
+    dossierCharacterId: mv-npc-cenyan
+    sourceLoreIds:
+      - lore-mv-npc-cenyan
+  - schemaVersion: 1
+    characterId: mv-npc-luoting
+    displayName: 洛汀
+    aliases:
+      - 遗址看守
+    tier: important
+    profileLevel: full
+    status: active
+    gender: 未限定
+    age: null
+    occupation: 遗址看守
+    socialClass: 镇民
+    factionIds:
+      - mv-faction-wardens
+    initialLocationId: mv-ruin-gate
+    publicSummary: 维护遗址门庭、访客登记和灯具提醒，按相同规程对待每位协作者。
+    performance:
+      speechRegister: 守则式的平稳口吻
+      sentenceRhythm: 一条限制配一条理由和替代办法
+      vocabularyMarkers:
+        - 照明
+        - 登记
+      verbalTics:
+        - 先看清脚下。
+      behaviorAnchors:
+        - 指给访客看可替代的安全路径
+      motivationAnchors:
+        - 使开放与安全可以同时成立
+      forbiddenPatterns:
+        - 不能要求完成无关任务才准许入场
+      exampleLines:
+        - 回廊要有灯；若暂时没有，先去大厅看摹本。
+    dossierCharacterId: mv-npc-luoting
+    sourceLoreIds:
+      - lore-mv-npc-luoting
