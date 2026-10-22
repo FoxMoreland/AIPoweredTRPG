@@ -1,0 +1,295 @@
+{
+  "manifest": {
+    "format": "aipowered-trpg-save",
+    "version": 7,
+    "exportedAt": "2026-10-22T15:27:52.000Z",
+    "worldId": "template-demo",
+    "worldVersion": "0.1.0",
+    "worldChecksum": "37acc250a9f136320ab0a50bd2debe130a255239222dec4d868bb013de1d3ab3",
+    "campaignId": "template-demo-campaign",
+    "preferredProfile": null
+  },
+  "payload": {
+    "session": {
+      "id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+      "worldId": "template-demo",
+      "worldRevisionId": "template-demo@0.1.0",
+      "campaignId": "template-demo-campaign",
+      "modelProfileId": "00000000-0000-4000-8000-000000000001",
+      "title": "v0.7.0 固定单人样本",
+      "status": "active",
+      "createdAt": "2026-10-22T15:27:51.935Z",
+      "updatedAt": "2026-10-22T15:27:51.980Z",
+      "timelineGeneration": 0,
+      "undoFloorSequence": 0,
+      "parentSessionId": null,
+      "branchFromSequence": null,
+      "branchAnchorType": null,
+      "branchAnchorId": null,
+      "revision": 1,
+      "stateJson": "{\"sessionId\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"worldId\":\"template-demo\",\"worldRevisionId\":\"template-demo@0.1.0\",\"locationId\":\"demo-hub\",\"worldTime\":{\"calendar\":\"new-covenant\",\"display\":\"新协约历112年·入席日·上午\",\"turn\":1},\"campaignProgress\":{\"campaignId\":\"template-demo-campaign\",\"chapterId\":\"demo-chapter\",\"activeSceneId\":\"demo-opening\",\"activePlotIds\":[\"sixth-seat-establishment\"],\"completedSceneIds\":[]},\"activeSceneCharacterIds\":[\"protagonist-demo\",\"npc-guide\"],\"player\":{\"id\":\"protagonist-demo\",\"type\":\"character\",\"name\":\"旅行者\",\"locationId\":\"demo-hub\",\"attributes\":{},\"conditions\":[]},\"entities\":{\"npc-guide\":{\"id\":\"npc-guide\",\"type\":\"character\",\"name\":\"引导员\",\"locationId\":\"demo-hub\",\"attributes\":{},\"conditions\":[]}},\"inventory\":[{\"id\":\"3f4279f6-9f28-48a3-98cf-50c71a432fb0\",\"itemId\":\"sixth-seat-key\",\"ownerId\":\"protagonist-demo\",\"quantity\":1,\"equipped\":false,\"attributes\":{\"sealed\":true}}],\"quests\":{},\"relationships\":[{\"sourceId\":\"protagonist-demo\",\"targetId\":\"npc-guide\",\"metrics\":{\"affection\":0,\"privateTrust\":0,\"politicalCompatibility\":0,\"boundaryRespect\":0,\"sharedResponsibility\":0},\"facts\":[\"尚未形成稳定的私人判断。\"],\"lastChangedTurn\":0}],\"knowledgeByEntity\":{\"protagonist-demo\":[\"lore-world-rule\"]},\"flags\":{\"sceneEntryTurn\":0,\"petitionDirection\":null},\"facts\":[],\"knownLocationIds\":[\"demo-gate\",\"demo-hub\",\"demo-archive\"],\"storyNodeStates\":{\"demo-opening\":{\"nodeId\":\"demo-opening\",\"status\":\"active\",\"activatedTurn\":0,\"completedTurn\":null}},\"focusedStoryNodeId\":\"demo-opening\",\"schemaVersion\":5,\"plotTaskProgress\":{\"activeMainlineTaskId\":\"demo-main-task\",\"tasks\":{\"demo-main-task\":{\"taskId\":\"demo-main-task\",\"status\":\"active\",\"activatedTurn\":0,\"completedTurn\":null,\"completionTurnId\":null,\"completionSummary\":null}}}}",
+      "worldVersion": "0.1.0"
+    },
+    "turns": [
+      {
+        "id": "92d795bb-0024-42dc-b37f-c637b84fbe8f",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "sequence": 1,
+        "player_action_json": "{\"id\":\"efaf4509-c670-45d3-84c1-40da5ee52fac\",\"sessionId\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"text\":\"观察周围环境\",\"inputMode\":\"action\",\"freedom\":0,\"detail\":0,\"channel\":\"adventure\",\"targetEntityId\":null,\"submittedAt\":\"2026-10-22T15:27:51.947Z\"}",
+        "resolution_json": "{\"accepted\":true,\"intent\":\"observe\",\"targetEntityIds\":[],\"stateChanges\":[{\"path\":\"worldTime.turn\",\"operation\":\"set\",\"value\":1,\"reason\":\"记录本次叙事回合。\"}],\"checks\":[],\"failureKind\":\"none\",\"constraintFindings\":[{\"declarationIndex\":null,\"accepted\":true,\"failureKind\":\"none\",\"description\":\"行动满足客观条件。\"}],\"sceneAdvanced\":false,\"approvedLocationPath\":[],\"fromLocationId\":null,\"toLocationId\":null}",
+        "narration": "旅行者在核心大厅安静地观察四周。引导员在旁等候。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。窗外的光落在桌边，记录册整齐地摆放着，旅行者仔细辨认眼前的陈设，暂时没有采取其他行动。",
+        "channel": "adventure",
+        "target_entity_id": null,
+        "regeneration_count": 0,
+        "regenerated_at": null,
+        "model_metadata_json": "{\"calls\":[{\"role\":\"npc_voice\",\"model\":\"phase0-offline\",\"durationMs\":2,\"promptTokens\":null,\"completionTokens\":null,\"finishReason\":\"stop\",\"returnedFields\":[\"cues\"],\"status\":\"completed\",\"errorCode\":null,\"errorDetail\":null,\"checkpointNodeId\":\"npc_voice:1:eaa8164a64c6e6209b6d1e40\",\"modelSource\":\"primary\",\"inputHash\":\"eaa8164a64c6e6209b6d1e402a01cb248fba2bbebd9028709067f5fc6ad8fb02\",\"outputHash\":\"ce17e624bf8e906f5d65cfae75b4c25b1e7de1d5c5814b7920dd33b484f9cfe8\",\"provider\":\"openai-compatible\",\"endpoint\":\"https://offline.invalid\",\"inputTokenEstimate\":748,\"outputTokenLimit\":8192,\"contextWindow\":128000,\"contextTrimmedEntries\":[]},{\"role\":\"narrative\",\"model\":\"phase0-offline\",\"durationMs\":1,\"promptTokens\":null,\"completionTokens\":null,\"finishReason\":\"stop\",\"returnedFields\":[\"text\"],\"status\":\"completed\",\"errorCode\":null,\"errorDetail\":null,\"checkpointNodeId\":\"narrative:1:332e3da5b094835a91e10052\",\"modelSource\":\"primary\",\"inputHash\":\"332e3da5b094835a91e100525493cd9d47965fae6f26004d09708ff64c776a74\",\"outputHash\":\"5c9619152778bb97d2b46915e37e52c1f59c08efee94ac37bbd8dc5832321012\",\"provider\":\"openai-compatible\",\"endpoint\":\"https://offline.invalid\",\"inputTokenEstimate\":1467,\"outputTokenLimit\":1592,\"contextWindow\":128000,\"contextTrimmedEntries\":[]},{\"role\":\"npc\",\"model\":\"phase0-offline\",\"durationMs\":1,\"promptTokens\":null,\"completionTokens\":null,\"finishReason\":\"stop\",\"returnedFields\":[\"findings\",\"storyCoverage\",\"knowledgeEvents\"],\"status\":\"completed\",\"errorCode\":null,\"errorDetail\":null,\"checkpointNodeId\":\"npc:1:9f37312ce54c122c12603d13\",\"modelSource\":\"primary\",\"inputHash\":\"9f37312ce54c122c12603d1386e38dab185f8c468a2d3b0ed5733984ca0799cd\",\"outputHash\":\"9d0f2143c61cfbb6c0cf0425ce8b447811a32d48ec37333ba8b3700218631b36\",\"provider\":\"openai-compatible\",\"endpoint\":\"https://offline.invalid\",\"inputTokenEstimate\":1737,\"outputTokenLimit\":8192,\"contextWindow\":128000,\"contextTrimmedEntries\":[]},{\"role\":\"continuity\",\"model\":\"phase0-offline\",\"durationMs\":0,\"promptTokens\":null,\"completionTokens\":null,\"finishReason\":\"stop\",\"returnedFields\":[\"findings\",\"storyCoverage\",\"knowledgeEvents\"],\"status\":\"completed\",\"errorCode\":null,\"errorDetail\":null,\"checkpointNodeId\":\"continuity:1:fb5cf3ce670ba52584e44d78\",\"modelSource\":\"primary\",\"inputHash\":\"fb5cf3ce670ba52584e44d78f60e0a626bf37acb1c2f15d0e4ed8c24f45fa4e2\",\"outputHash\":\"fc6069ef5721ee388f2042bc4eba1f2dfd43425deaa0497f6f204153a84f8e91\",\"provider\":\"openai-compatible\",\"endpoint\":\"https://offline.invalid\",\"inputTokenEstimate\":1972,\"outputTokenLimit\":8192,\"contextWindow\":128000,\"contextTrimmedEntries\":[]},{\"role\":\"npc_voice\",\"model\":\"phase0-offline\",\"durationMs\":0,\"promptTokens\":null,\"completionTokens\":null,\"finishReason\":\"stop\",\"returnedFields\":[\"findings\",\"storyCoverage\",\"knowledgeEvents\"],\"status\":\"completed\",\"errorCode\":null,\"errorDetail\":null,\"checkpointNodeId\":\"npc_voice:2:5703ddf6909f60ba03e1b4c9\",\"modelSource\":\"primary\",\"inputHash\":\"5703ddf6909f60ba03e1b4c931237cf807eed6f941906d751e1405615004ff3d\",\"outputHash\":\"9d0f2143c61cfbb6c0cf0425ce8b447811a32d48ec37333ba8b3700218631b36\",\"provider\":\"openai-compatible\",\"endpoint\":\"https://offline.invalid\",\"inputTokenEstimate\":1126,\"outputTokenLimit\":8192,\"contextWindow\":128000,\"contextTrimmedEntries\":[]},{\"role\":\"npc\",\"model\":\"phase0-offline\",\"durationMs\":1,\"promptTokens\":null,\"completionTokens\":null,\"finishReason\":null,\"returnedFields\":[],\"status\":\"failed\",\"errorCode\":\"internal_error\",\"errorDetail\":\"Unexpected offline model responsibility: 根据本轮已确认行动与最终正文提出正式人物关系更新和至多1项NPC人物事件。npc-background人物及其匿名称谓只在本轮有效，必须完全排除，不得为其建立关系、事件、联系人或后续事项。必须有输入、\",\"checkpointNodeId\":\"npc:2:d3915327524cb33b07b6e3b8\",\"modelSource\":\"primary\",\"inputHash\":\"d3915327524cb33b07b6e3b805e6f9f036758a0091c9b4a50ed72af64822d89c\",\"failureClass\":\"internal\",\"provider\":\"openai-compatible\",\"endpoint\":\"https://offline.invalid\",\"inputTokenEstimate\":942,\"outputTokenLimit\":8192,\"contextWindow\":128000,\"contextTrimmedEntries\":[]}]}",
+        "created_at": "2026-10-22T15:27:51.980Z"
+      }
+    ],
+    "openThreads": [],
+    "memoryRecords": [],
+    "memoryLinks": [],
+    "sessionCharacters": [
+      {
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "npc-guide",
+        "encountered_at_turn": 0,
+        "interaction_count": 0,
+        "attitude_band": "礼貌",
+        "key_impressions_json": "[]",
+        "updated_at": "2026-10-22T15:27:51.938Z"
+      },
+      {
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "protagonist-demo",
+        "encountered_at_turn": 0,
+        "interaction_count": 0,
+        "attitude_band": "礼貌",
+        "key_impressions_json": "[]",
+        "updated_at": "2026-10-22T15:27:51.938Z"
+      }
+    ],
+    "dossierUnlocks": [
+      {
+        "id": "3044f244-1668-4c1d-ab1c-358f84b885e7",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "npc-guide",
+        "section_id": "background",
+        "unlocked_at_turn": 0,
+        "reason": "主角初始档案",
+        "created_at": "2026-10-22T15:27:51.944Z"
+      },
+      {
+        "id": "a892d08d-6068-4261-8665-80e9b7c22e24",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "npc-guide",
+        "section_id": "basic",
+        "unlocked_at_turn": 0,
+        "reason": "主角初始档案",
+        "created_at": "2026-10-22T15:27:51.944Z"
+      },
+      {
+        "id": "61efea82-54de-40e7-9413-331a6ffccd43",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "npc-guide",
+        "section_id": "personality",
+        "unlocked_at_turn": 0,
+        "reason": "主角初始档案",
+        "created_at": "2026-10-22T15:27:51.944Z"
+      },
+      {
+        "id": "eed72b12-8022-48d3-8ffe-c78a0ab3d433",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "npc-guide",
+        "section_id": "preferences",
+        "unlocked_at_turn": 0,
+        "reason": "主角初始档案",
+        "created_at": "2026-10-22T15:27:51.944Z"
+      },
+      {
+        "id": "1a746e04-f6d9-41e5-9b34-5882b52a15f4",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "npc-guide",
+        "section_id": "story",
+        "unlocked_at_turn": 0,
+        "reason": "主角初始档案",
+        "created_at": "2026-10-22T15:27:51.944Z"
+      },
+      {
+        "id": "8cbad042-dce3-4e6b-999b-1f58f76a3fa9",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "protagonist-demo",
+        "section_id": "background",
+        "unlocked_at_turn": 0,
+        "reason": "主角初始档案",
+        "created_at": "2026-10-22T15:27:51.945Z"
+      },
+      {
+        "id": "8f272986-de1e-4581-8bba-0b71ef48915b",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "protagonist-demo",
+        "section_id": "basic",
+        "unlocked_at_turn": 0,
+        "reason": "主角初始档案",
+        "created_at": "2026-10-22T15:27:51.944Z"
+      },
+      {
+        "id": "5d541fb7-a7e4-46d1-bf2d-839bbf7f7f52",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "protagonist-demo",
+        "section_id": "personality",
+        "unlocked_at_turn": 0,
+        "reason": "主角初始档案",
+        "created_at": "2026-10-22T15:27:51.944Z"
+      },
+      {
+        "id": "c2640ff8-2691-4bde-af2c-91d2882195ab",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "protagonist-demo",
+        "section_id": "preferences",
+        "unlocked_at_turn": 0,
+        "reason": "主角初始档案",
+        "created_at": "2026-10-22T15:27:51.944Z"
+      },
+      {
+        "id": "3c21a856-fc9f-4017-a521-e1b145e43c94",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "protagonist-demo",
+        "section_id": "story",
+        "unlocked_at_turn": 0,
+        "reason": "主角初始档案",
+        "created_at": "2026-10-22T15:27:51.945Z"
+      }
+    ],
+    "preferenceEvents": [],
+    "notifications": [],
+    "telexContacts": [],
+    "telexDrafts": [],
+    "telexMessages": [],
+    "telexReplyJobs": [],
+    "telexDispatchJobs": [],
+    "turnKnowledgeEvents": [
+      {
+        "id": "3ace15d6-c77a-4839-bd4a-16bd7afe1981",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "turn_id": "92d795bb-0024-42dc-b37f-c637b84fbe8f",
+        "turn_sequence": 1,
+        "summary": "已确认行动类型：observe；记录本次叙事回合。",
+        "entity_ids_json": "[]",
+        "fact_ids_json": "[]",
+        "tags_json": "[\"observe\"]",
+        "location_id": "demo-hub",
+        "from_location_id": null,
+        "to_location_id": null,
+        "location_path_json": "[]",
+        "plot_ids_json": "[\"sixth-seat-establishment\"]",
+        "known_by_json": "[\"protagonist-demo\",\"npc-guide\"]",
+        "visibility": "scene",
+        "source": "rule",
+        "created_at": "2026-10-22T15:27:51.985Z"
+      }
+    ],
+    "postTurnJobs": [
+      {
+        "id": "5fe96779-af32-4108-9c76-f5355c3d603d",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "turn_id": "92d795bb-0024-42dc-b37f-c637b84fbe8f",
+        "kind": "memory_extraction",
+        "status": "completed",
+        "attempts": 1,
+        "last_error_code": null,
+        "role": "memory_extraction",
+        "primary_model": "phase0-offline",
+        "fallback_model": "phase0-offline",
+        "model_source": "primary",
+        "failure_class": null,
+        "last_error_detail": null,
+        "dependency_job_id": null,
+        "next_retry_at": null,
+        "created_at": "2026-10-22T15:27:51.985Z",
+        "updated_at": "2026-10-22T15:27:51.995Z"
+      },
+      {
+        "id": "64bd7f2e-7c93-4aa9-bf22-f752c260d061",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "turn_id": "92d795bb-0024-42dc-b37f-c637b84fbe8f",
+        "kind": "todo_resolution",
+        "status": "completed",
+        "attempts": 1,
+        "last_error_code": null,
+        "role": "todo_resolution",
+        "primary_model": "phase0-offline",
+        "fallback_model": "phase0-offline",
+        "model_source": "primary",
+        "failure_class": null,
+        "last_error_detail": null,
+        "dependency_job_id": null,
+        "next_retry_at": null,
+        "created_at": "2026-10-22T15:27:51.985Z",
+        "updated_at": "2026-10-22T15:27:51.997Z"
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "fb0add9a-13aa-4f71-bae9-b711271d0f1b",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "sequence": 0,
+        "turn_id": null,
+        "schema_version": 1,
+        "snapshot_json": "{\"schemaVersion\":1,\"revision\":0,\"state\":{\"sessionId\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"worldId\":\"template-demo\",\"worldRevisionId\":\"template-demo@0.1.0\",\"locationId\":\"demo-hub\",\"worldTime\":{\"calendar\":\"new-covenant\",\"display\":\"新协约历112年·入席日·上午\",\"turn\":0},\"campaignProgress\":{\"campaignId\":\"template-demo-campaign\",\"chapterId\":\"demo-chapter\",\"activeSceneId\":\"demo-opening\",\"activePlotIds\":[\"sixth-seat-establishment\"],\"completedSceneIds\":[]},\"activeSceneCharacterIds\":[\"protagonist-demo\",\"npc-guide\"],\"player\":{\"id\":\"protagonist-demo\",\"type\":\"character\",\"name\":\"旅行者\",\"locationId\":\"demo-hub\",\"attributes\":{},\"conditions\":[]},\"entities\":{\"npc-guide\":{\"id\":\"npc-guide\",\"type\":\"character\",\"name\":\"引导员\",\"locationId\":\"demo-hub\",\"attributes\":{},\"conditions\":[]}},\"inventory\":[{\"id\":\"3f4279f6-9f28-48a3-98cf-50c71a432fb0\",\"itemId\":\"sixth-seat-key\",\"ownerId\":\"protagonist-demo\",\"quantity\":1,\"equipped\":false,\"attributes\":{\"sealed\":true}}],\"quests\":{},\"relationships\":[{\"sourceId\":\"protagonist-demo\",\"targetId\":\"npc-guide\",\"metrics\":{\"affection\":0,\"privateTrust\":0,\"politicalCompatibility\":0,\"boundaryRespect\":0,\"sharedResponsibility\":0},\"facts\":[\"尚未形成稳定的私人判断。\"],\"lastChangedTurn\":0}],\"knowledgeByEntity\":{\"protagonist-demo\":[\"lore-world-rule\"]},\"flags\":{\"sceneEntryTurn\":0,\"petitionDirection\":null},\"facts\":[],\"knownLocationIds\":[\"demo-gate\",\"demo-hub\",\"demo-archive\"],\"storyNodeStates\":{\"demo-opening\":{\"nodeId\":\"demo-opening\",\"status\":\"active\",\"activatedTurn\":0,\"completedTurn\":null}},\"focusedStoryNodeId\":\"demo-opening\",\"plotTaskProgress\":{\"activeMainlineTaskId\":\"demo-main-task\",\"tasks\":{\"demo-main-task\":{\"taskId\":\"demo-main-task\",\"status\":\"active\",\"activatedTurn\":0,\"completedTurn\":null,\"completionTurnId\":null,\"completionSummary\":null}}},\"schemaVersion\":5},\"tables\":{\"session_characters\":[{\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"encountered_at_turn\":0,\"interaction_count\":0,\"attitude_band\":\"礼貌\",\"key_impressions_json\":\"[]\",\"updated_at\":\"2026-10-22T15:27:51.938Z\"},{\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"encountered_at_turn\":0,\"interaction_count\":0,\"attitude_band\":\"礼貌\",\"key_impressions_json\":\"[]\",\"updated_at\":\"2026-10-22T15:27:51.938Z\"}],\"dossier_unlocks\":[{\"id\":\"3044f244-1668-4c1d-ab1c-358f84b885e7\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"section_id\":\"background\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"a892d08d-6068-4261-8665-80e9b7c22e24\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"section_id\":\"basic\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"61efea82-54de-40e7-9413-331a6ffccd43\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"section_id\":\"personality\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"eed72b12-8022-48d3-8ffe-c78a0ab3d433\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"section_id\":\"preferences\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"1a746e04-f6d9-41e5-9b34-5882b52a15f4\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"section_id\":\"story\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"8cbad042-dce3-4e6b-999b-1f58f76a3fa9\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"section_id\":\"background\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.945Z\"},{\"id\":\"8f272986-de1e-4581-8bba-0b71ef48915b\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"section_id\":\"basic\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"5d541fb7-a7e4-46d1-bf2d-839bbf7f7f52\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"section_id\":\"personality\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"c2640ff8-2691-4bde-af2c-91d2882195ab\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"section_id\":\"preferences\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"3c21a856-fc9f-4017-a521-e1b145e43c94\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"section_id\":\"story\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.945Z\"}],\"relationship_preference_events\":[],\"player_notifications\":[],\"telex_contacts\":[],\"telex_drafts\":[],\"telex_messages\":[],\"turn_knowledge_events\":[],\"telex_dispatch_jobs\":[],\"telex_reply_jobs\":[],\"post_turn_jobs\":[],\"open_threads\":[],\"memory_records\":[],\"memory_links\":[],\"session_character_profiles\":[{\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"source\":\"world\",\"tier\":\"important\",\"profile_level\":\"full\",\"profile_json\":\"{\\\"characterId\\\":\\\"npc-guide\\\",\\\"displayName\\\":\\\"引导员\\\",\\\"aliases\\\":[\\\"向导\\\"],\\\"tier\\\":\\\"important\\\",\\\"profileLevel\\\":\\\"full\\\",\\\"status\\\":\\\"active\\\",\\\"gender\\\":\\\"未设定\\\",\\\"age\\\":null,\\\"ageText\\\":null,\\\"occupation\\\":\\\"区域引导员\\\",\\\"socialClass\\\":\\\"\\\",\\\"factionIds\\\":[],\\\"publicSummary\\\":\\\"熟悉区域规则并愿意提供有限帮助的引导员。\\\",\\\"performance\\\":{\\\"speechRegister\\\":\\\"清晰克制\\\",\\\"sentenceRhythm\\\":\\\"先给结论再补充缘由\\\",\\\"vocabularyMarkers\\\":[\\\"规则\\\",\\\"记录\\\"],\\\"verbalTics\\\":[\\\"先确认这一点\\\"],\\\"behaviorAnchors\\\":[\\\"先确认事实再给建议\\\"],\\\"motivationAnchors\\\":[\\\"帮助访客安全行动\\\"],\\\"forbiddenPatterns\\\":[\\\"全知全能\\\",\\\"替玩家做决定\\\"],\\\"exampleLines\\\":[\\\"先确认这一点，再决定是否继续。\\\"]},\\\"dossierCharacterId\\\":\\\"npc-guide\\\",\\\"sourceLoreIds\\\":[\\\"lore-guide\\\"],\\\"sessionId\\\":\\\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\\\",\\\"source\\\":\\\"world\\\",\\\"appearance\\\":\\\"\\\",\\\"voice\\\":\\\"\\\",\\\"habits\\\":\\\"\\\",\\\"personality\\\":\\\"\\\",\\\"abilities\\\":[],\\\"flaws\\\":[],\\\"motivations\\\":[],\\\"privateBackground\\\":\\\"\\\",\\\"plotFunction\\\":\\\"熟悉区域规则并愿意提供有限帮助的引导员。\\\",\\\"recurrence\\\":\\\"\\\",\\\"writingBoundaries\\\":[],\\\"knownBy\\\":[],\\\"createdTurn\\\":0,\\\"updatedTurn\\\":0,\\\"dedupeKey\\\":\\\"world:npc-guide\\\"}\",\"dedupe_key\":\"world:npc-guide\",\"created_turn\":0,\"updated_turn\":0,\"created_at\":\"2026-10-22T15:27:51.942Z\",\"updated_at\":\"2026-10-22T15:27:51.942Z\"},{\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"source\":\"world\",\"tier\":\"core\",\"profile_level\":\"full\",\"profile_json\":\"{\\\"characterId\\\":\\\"protagonist-demo\\\",\\\"displayName\\\":\\\"旅行者\\\",\\\"aliases\\\":[\\\"主角\\\"],\\\"tier\\\":\\\"core\\\",\\\"profileLevel\\\":\\\"full\\\",\\\"status\\\":\\\"active\\\",\\\"gender\\\":\\\"未设定\\\",\\\"age\\\":null,\\\"ageText\\\":null,\\\"occupation\\\":\\\"探索者\\\",\\\"socialClass\\\":\\\"\\\",\\\"factionIds\\\":[],\\\"publicSummary\\\":\\\"由玩家扮演的旅行者。\\\",\\\"performance\\\":{\\\"speechRegister\\\":\\\"自由\\\",\\\"sentenceRhythm\\\":\\\"由玩家决定\\\",\\\"vocabularyMarkers\\\":[],\\\"verbalTics\\\":[],\\\"behaviorAnchors\\\":[\\\"根据玩家输入行动\\\"],\\\"motivationAnchors\\\":[\\\"探索并理解世界\\\"],\\\"forbiddenPatterns\\\":[\\\"替玩家决定关键行动\\\"],\\\"exampleLines\\\":[]},\\\"dossierCharacterId\\\":\\\"protagonist-demo\\\",\\\"sourceLoreIds\\\":[\\\"lore-protagonist\\\"],\\\"sessionId\\\":\\\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\\\",\\\"source\\\":\\\"world\\\",\\\"appearance\\\":\\\"\\\",\\\"voice\\\":\\\"\\\",\\\"habits\\\":\\\"\\\",\\\"personality\\\":\\\"\\\",\\\"abilities\\\":[],\\\"flaws\\\":[],\\\"motivations\\\":[],\\\"privateBackground\\\":\\\"\\\",\\\"plotFunction\\\":\\\"由玩家扮演的旅行者。\\\",\\\"recurrence\\\":\\\"\\\",\\\"writingBoundaries\\\":[],\\\"knownBy\\\":[],\\\"createdTurn\\\":0,\\\"updatedTurn\\\":0,\\\"dedupeKey\\\":\\\"world:protagonist-demo\\\"}\",\"dedupe_key\":\"world:protagonist-demo\",\"created_turn\":0,\"updated_turn\":0,\"created_at\":\"2026-10-22T15:27:51.942Z\",\"updated_at\":\"2026-10-22T15:27:51.942Z\"}],\"character_relationships\":[],\"character_events\":[],\"npc_simulation_jobs\":[],\"session_location_profiles\":[],\"session_location_connections\":[],\"location_visit_events\":[],\"location_simulation_jobs\":[],\"location_reconciliation_audits\":[]}}",
+        "checksum": "75858273b3bb9df620c2659369d33421fbbe07d9ea5198e2e9fd5a84376585f6",
+        "status": "sealed",
+        "created_at": "2026-10-22T15:27:51.937Z",
+        "sealed_at": "2026-10-22T15:27:51.946Z"
+      },
+      {
+        "id": "a69d651a-1524-44f8-a0a4-634f86a952e2",
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "sequence": 1,
+        "turn_id": "92d795bb-0024-42dc-b37f-c637b84fbe8f",
+        "schema_version": 1,
+        "snapshot_json": "{\"schemaVersion\":1,\"revision\":1,\"state\":{\"sessionId\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"worldId\":\"template-demo\",\"worldRevisionId\":\"template-demo@0.1.0\",\"locationId\":\"demo-hub\",\"worldTime\":{\"calendar\":\"new-covenant\",\"display\":\"新协约历112年·入席日·上午\",\"turn\":1},\"campaignProgress\":{\"campaignId\":\"template-demo-campaign\",\"chapterId\":\"demo-chapter\",\"activeSceneId\":\"demo-opening\",\"activePlotIds\":[\"sixth-seat-establishment\"],\"completedSceneIds\":[]},\"activeSceneCharacterIds\":[\"protagonist-demo\",\"npc-guide\"],\"player\":{\"id\":\"protagonist-demo\",\"type\":\"character\",\"name\":\"旅行者\",\"locationId\":\"demo-hub\",\"attributes\":{},\"conditions\":[]},\"entities\":{\"npc-guide\":{\"id\":\"npc-guide\",\"type\":\"character\",\"name\":\"引导员\",\"locationId\":\"demo-hub\",\"attributes\":{},\"conditions\":[]}},\"inventory\":[{\"id\":\"3f4279f6-9f28-48a3-98cf-50c71a432fb0\",\"itemId\":\"sixth-seat-key\",\"ownerId\":\"protagonist-demo\",\"quantity\":1,\"equipped\":false,\"attributes\":{\"sealed\":true}}],\"quests\":{},\"relationships\":[{\"sourceId\":\"protagonist-demo\",\"targetId\":\"npc-guide\",\"metrics\":{\"affection\":0,\"privateTrust\":0,\"politicalCompatibility\":0,\"boundaryRespect\":0,\"sharedResponsibility\":0},\"facts\":[\"尚未形成稳定的私人判断。\"],\"lastChangedTurn\":0}],\"knowledgeByEntity\":{\"protagonist-demo\":[\"lore-world-rule\"]},\"flags\":{\"sceneEntryTurn\":0,\"petitionDirection\":null},\"facts\":[],\"knownLocationIds\":[\"demo-gate\",\"demo-hub\",\"demo-archive\"],\"storyNodeStates\":{\"demo-opening\":{\"nodeId\":\"demo-opening\",\"status\":\"active\",\"activatedTurn\":0,\"completedTurn\":null}},\"focusedStoryNodeId\":\"demo-opening\",\"plotTaskProgress\":{\"activeMainlineTaskId\":\"demo-main-task\",\"tasks\":{\"demo-main-task\":{\"taskId\":\"demo-main-task\",\"status\":\"active\",\"activatedTurn\":0,\"completedTurn\":null,\"completionTurnId\":null,\"completionSummary\":null}}},\"schemaVersion\":5},\"tables\":{\"session_characters\":[{\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"encountered_at_turn\":0,\"interaction_count\":0,\"attitude_band\":\"礼貌\",\"key_impressions_json\":\"[]\",\"updated_at\":\"2026-10-22T15:27:51.938Z\"},{\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"encountered_at_turn\":0,\"interaction_count\":0,\"attitude_band\":\"礼貌\",\"key_impressions_json\":\"[]\",\"updated_at\":\"2026-10-22T15:27:51.938Z\"}],\"dossier_unlocks\":[{\"id\":\"3044f244-1668-4c1d-ab1c-358f84b885e7\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"section_id\":\"background\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"a892d08d-6068-4261-8665-80e9b7c22e24\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"section_id\":\"basic\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"61efea82-54de-40e7-9413-331a6ffccd43\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"section_id\":\"personality\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"eed72b12-8022-48d3-8ffe-c78a0ab3d433\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"section_id\":\"preferences\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"1a746e04-f6d9-41e5-9b34-5882b52a15f4\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"section_id\":\"story\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"8cbad042-dce3-4e6b-999b-1f58f76a3fa9\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"section_id\":\"background\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.945Z\"},{\"id\":\"8f272986-de1e-4581-8bba-0b71ef48915b\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"section_id\":\"basic\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"5d541fb7-a7e4-46d1-bf2d-839bbf7f7f52\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"section_id\":\"personality\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"c2640ff8-2691-4bde-af2c-91d2882195ab\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"section_id\":\"preferences\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.944Z\"},{\"id\":\"3c21a856-fc9f-4017-a521-e1b145e43c94\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"section_id\":\"story\",\"unlocked_at_turn\":0,\"reason\":\"主角初始档案\",\"created_at\":\"2026-10-22T15:27:51.945Z\"}],\"relationship_preference_events\":[],\"player_notifications\":[],\"telex_contacts\":[],\"telex_drafts\":[],\"telex_messages\":[],\"turn_knowledge_events\":[{\"id\":\"3ace15d6-c77a-4839-bd4a-16bd7afe1981\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"turn_id\":\"92d795bb-0024-42dc-b37f-c637b84fbe8f\",\"turn_sequence\":1,\"summary\":\"已确认行动类型：observe；记录本次叙事回合。\",\"entity_ids_json\":\"[]\",\"fact_ids_json\":\"[]\",\"tags_json\":\"[\\\"observe\\\"]\",\"location_id\":\"demo-hub\",\"from_location_id\":null,\"to_location_id\":null,\"location_path_json\":\"[]\",\"plot_ids_json\":\"[\\\"sixth-seat-establishment\\\"]\",\"known_by_json\":\"[\\\"protagonist-demo\\\",\\\"npc-guide\\\"]\",\"visibility\":\"scene\",\"source\":\"rule\",\"created_at\":\"2026-10-22T15:27:51.985Z\"}],\"telex_dispatch_jobs\":[],\"telex_reply_jobs\":[],\"post_turn_jobs\":[{\"id\":\"5fe96779-af32-4108-9c76-f5355c3d603d\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"turn_id\":\"92d795bb-0024-42dc-b37f-c637b84fbe8f\",\"kind\":\"memory_extraction\",\"status\":\"completed\",\"attempts\":1,\"last_error_code\":null,\"role\":\"memory_extraction\",\"primary_model\":\"phase0-offline\",\"fallback_model\":\"phase0-offline\",\"model_source\":\"primary\",\"failure_class\":null,\"last_error_detail\":null,\"dependency_job_id\":null,\"next_retry_at\":null,\"created_at\":\"2026-10-22T15:27:51.985Z\",\"updated_at\":\"2026-10-22T15:27:51.995Z\"},{\"id\":\"64bd7f2e-7c93-4aa9-bf22-f752c260d061\",\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"turn_id\":\"92d795bb-0024-42dc-b37f-c637b84fbe8f\",\"kind\":\"todo_resolution\",\"status\":\"completed\",\"attempts\":1,\"last_error_code\":null,\"role\":\"todo_resolution\",\"primary_model\":\"phase0-offline\",\"fallback_model\":\"phase0-offline\",\"model_source\":\"primary\",\"failure_class\":null,\"last_error_detail\":null,\"dependency_job_id\":null,\"next_retry_at\":null,\"created_at\":\"2026-10-22T15:27:51.985Z\",\"updated_at\":\"2026-10-22T15:27:51.997Z\"}],\"open_threads\":[],\"memory_records\":[],\"memory_links\":[],\"session_character_profiles\":[{\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"npc-guide\",\"source\":\"world\",\"tier\":\"important\",\"profile_level\":\"full\",\"profile_json\":\"{\\\"characterId\\\":\\\"npc-guide\\\",\\\"displayName\\\":\\\"引导员\\\",\\\"aliases\\\":[\\\"向导\\\"],\\\"tier\\\":\\\"important\\\",\\\"profileLevel\\\":\\\"full\\\",\\\"status\\\":\\\"active\\\",\\\"gender\\\":\\\"未设定\\\",\\\"age\\\":null,\\\"ageText\\\":null,\\\"occupation\\\":\\\"区域引导员\\\",\\\"socialClass\\\":\\\"\\\",\\\"factionIds\\\":[],\\\"publicSummary\\\":\\\"熟悉区域规则并愿意提供有限帮助的引导员。\\\",\\\"performance\\\":{\\\"speechRegister\\\":\\\"清晰克制\\\",\\\"sentenceRhythm\\\":\\\"先给结论再补充缘由\\\",\\\"vocabularyMarkers\\\":[\\\"规则\\\",\\\"记录\\\"],\\\"verbalTics\\\":[\\\"先确认这一点\\\"],\\\"behaviorAnchors\\\":[\\\"先确认事实再给建议\\\"],\\\"motivationAnchors\\\":[\\\"帮助访客安全行动\\\"],\\\"forbiddenPatterns\\\":[\\\"全知全能\\\",\\\"替玩家做决定\\\"],\\\"exampleLines\\\":[\\\"先确认这一点，再决定是否继续。\\\"]},\\\"dossierCharacterId\\\":\\\"npc-guide\\\",\\\"sourceLoreIds\\\":[\\\"lore-guide\\\"],\\\"sessionId\\\":\\\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\\\",\\\"source\\\":\\\"world\\\",\\\"appearance\\\":\\\"\\\",\\\"voice\\\":\\\"\\\",\\\"habits\\\":\\\"\\\",\\\"personality\\\":\\\"\\\",\\\"abilities\\\":[],\\\"flaws\\\":[],\\\"motivations\\\":[],\\\"privateBackground\\\":\\\"\\\",\\\"plotFunction\\\":\\\"熟悉区域规则并愿意提供有限帮助的引导员。\\\",\\\"recurrence\\\":\\\"\\\",\\\"writingBoundaries\\\":[],\\\"knownBy\\\":[],\\\"createdTurn\\\":0,\\\"updatedTurn\\\":0,\\\"dedupeKey\\\":\\\"world:npc-guide\\\"}\",\"dedupe_key\":\"world:npc-guide\",\"created_turn\":0,\"updated_turn\":0,\"created_at\":\"2026-10-22T15:27:51.942Z\",\"updated_at\":\"2026-10-22T15:27:51.942Z\"},{\"session_id\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"character_id\":\"protagonist-demo\",\"source\":\"world\",\"tier\":\"core\",\"profile_level\":\"full\",\"profile_json\":\"{\\\"characterId\\\":\\\"protagonist-demo\\\",\\\"displayName\\\":\\\"旅行者\\\",\\\"aliases\\\":[\\\"主角\\\"],\\\"tier\\\":\\\"core\\\",\\\"profileLevel\\\":\\\"full\\\",\\\"status\\\":\\\"active\\\",\\\"gender\\\":\\\"未设定\\\",\\\"age\\\":null,\\\"ageText\\\":null,\\\"occupation\\\":\\\"探索者\\\",\\\"socialClass\\\":\\\"\\\",\\\"factionIds\\\":[],\\\"publicSummary\\\":\\\"由玩家扮演的旅行者。\\\",\\\"performance\\\":{\\\"speechRegister\\\":\\\"自由\\\",\\\"sentenceRhythm\\\":\\\"由玩家决定\\\",\\\"vocabularyMarkers\\\":[],\\\"verbalTics\\\":[],\\\"behaviorAnchors\\\":[\\\"根据玩家输入行动\\\"],\\\"motivationAnchors\\\":[\\\"探索并理解世界\\\"],\\\"forbiddenPatterns\\\":[\\\"替玩家决定关键行动\\\"],\\\"exampleLines\\\":[]},\\\"dossierCharacterId\\\":\\\"protagonist-demo\\\",\\\"sourceLoreIds\\\":[\\\"lore-protagonist\\\"],\\\"sessionId\\\":\\\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\\\",\\\"source\\\":\\\"world\\\",\\\"appearance\\\":\\\"\\\",\\\"voice\\\":\\\"\\\",\\\"habits\\\":\\\"\\\",\\\"personality\\\":\\\"\\\",\\\"abilities\\\":[],\\\"flaws\\\":[],\\\"motivations\\\":[],\\\"privateBackground\\\":\\\"\\\",\\\"plotFunction\\\":\\\"由玩家扮演的旅行者。\\\",\\\"recurrence\\\":\\\"\\\",\\\"writingBoundaries\\\":[],\\\"knownBy\\\":[],\\\"createdTurn\\\":0,\\\"updatedTurn\\\":0,\\\"dedupeKey\\\":\\\"world:protagonist-demo\\\"}\",\"dedupe_key\":\"world:protagonist-demo\",\"created_turn\":0,\"updated_turn\":0,\"created_at\":\"2026-10-22T15:27:51.942Z\",\"updated_at\":\"2026-10-22T15:27:51.942Z\"}],\"character_relationships\":[],\"character_events\":[],\"npc_simulation_jobs\":[],\"session_location_profiles\":[],\"session_location_connections\":[],\"location_visit_events\":[],\"location_simulation_jobs\":[],\"location_reconciliation_audits\":[]}}",
+        "checksum": "931a9f5bfd1a721dab480c1e4e2a100c92edb906ac9590206b4d19616b5d4634",
+        "status": "sealed",
+        "created_at": "2026-10-22T15:27:51.990Z",
+        "sealed_at": "2026-10-22T15:27:51.998Z"
+      }
+    ],
+    "characterProfiles": [
+      {
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "npc-guide",
+        "source": "world",
+        "tier": "important",
+        "profile_level": "full",
+        "profile_json": "{\"characterId\":\"npc-guide\",\"displayName\":\"引导员\",\"aliases\":[\"向导\"],\"tier\":\"important\",\"profileLevel\":\"full\",\"status\":\"active\",\"gender\":\"未设定\",\"age\":null,\"ageText\":null,\"occupation\":\"区域引导员\",\"socialClass\":\"\",\"factionIds\":[],\"publicSummary\":\"熟悉区域规则并愿意提供有限帮助的引导员。\",\"performance\":{\"speechRegister\":\"清晰克制\",\"sentenceRhythm\":\"先给结论再补充缘由\",\"vocabularyMarkers\":[\"规则\",\"记录\"],\"verbalTics\":[\"先确认这一点\"],\"behaviorAnchors\":[\"先确认事实再给建议\"],\"motivationAnchors\":[\"帮助访客安全行动\"],\"forbiddenPatterns\":[\"全知全能\",\"替玩家做决定\"],\"exampleLines\":[\"先确认这一点，再决定是否继续。\"]},\"dossierCharacterId\":\"npc-guide\",\"sourceLoreIds\":[\"lore-guide\"],\"sessionId\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"source\":\"world\",\"appearance\":\"\",\"voice\":\"\",\"habits\":\"\",\"personality\":\"\",\"abilities\":[],\"flaws\":[],\"motivations\":[],\"privateBackground\":\"\",\"plotFunction\":\"熟悉区域规则并愿意提供有限帮助的引导员。\",\"recurrence\":\"\",\"writingBoundaries\":[],\"knownBy\":[],\"createdTurn\":0,\"updatedTurn\":0,\"dedupeKey\":\"world:npc-guide\"}",
+        "dedupe_key": "world:npc-guide",
+        "created_turn": 0,
+        "updated_turn": 0,
+        "created_at": "2026-10-22T15:27:51.942Z",
+        "updated_at": "2026-10-22T15:27:51.942Z"
+      },
+      {
+        "session_id": "4abc9068-af5d-45c2-b9ae-89f2e08a6526",
+        "character_id": "protagonist-demo",
+        "source": "world",
+        "tier": "core",
+        "profile_level": "full",
+        "profile_json": "{\"characterId\":\"protagonist-demo\",\"displayName\":\"旅行者\",\"aliases\":[\"主角\"],\"tier\":\"core\",\"profileLevel\":\"full\",\"status\":\"active\",\"gender\":\"未设定\",\"age\":null,\"ageText\":null,\"occupation\":\"探索者\",\"socialClass\":\"\",\"factionIds\":[],\"publicSummary\":\"由玩家扮演的旅行者。\",\"performance\":{\"speechRegister\":\"自由\",\"sentenceRhythm\":\"由玩家决定\",\"vocabularyMarkers\":[],\"verbalTics\":[],\"behaviorAnchors\":[\"根据玩家输入行动\"],\"motivationAnchors\":[\"探索并理解世界\"],\"forbiddenPatterns\":[\"替玩家决定关键行动\"],\"exampleLines\":[]},\"dossierCharacterId\":\"protagonist-demo\",\"sourceLoreIds\":[\"lore-protagonist\"],\"sessionId\":\"4abc9068-af5d-45c2-b9ae-89f2e08a6526\",\"source\":\"world\",\"appearance\":\"\",\"voice\":\"\",\"habits\":\"\",\"personality\":\"\",\"abilities\":[],\"flaws\":[],\"motivations\":[],\"privateBackground\":\"\",\"plotFunction\":\"由玩家扮演的旅行者。\",\"recurrence\":\"\",\"writingBoundaries\":[],\"knownBy\":[],\"createdTurn\":0,\"updatedTurn\":0,\"dedupeKey\":\"world:protagonist-demo\"}",
+        "dedupe_key": "world:protagonist-demo",
+        "created_turn": 0,
+        "updated_turn": 0,
+        "created_at": "2026-10-22T15:27:51.942Z",
+        "updated_at": "2026-10-22T15:27:51.942Z"
+      }
+    ],
+    "characterRelationships": [],
+    "characterEvents": [],
+    "npcSimulationJobs": [],
+    "locationProfiles": [],
+    "locationConnections": [],
+    "locationVisits": [],
+    "locationSimulationJobs": [],
+    "locationReconciliationAudits": []
+  }
+}

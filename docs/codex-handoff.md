@@ -1,5 +1,9 @@
 # Template 交接文档
 
+## QQ 多人改造准备
+
+本地以 `baseline/singleplayer-v0.7.0` 固定原始 `1016aa73d185`，在 `feature/multiplayer-core` 上开展后续开发。Phase 0 的回归测试、固定归档样本、旧存档兼容性矩阵及双轨边界见 [PHASE0.md](PHASE0.md)。默认测试已增加 `template-demo` 的单人生命周期与 AI 协议测试，生产验收使用临时世界和数据库；历史世界夹具测试仍未全部迁移。
+
 ## 当前基线
 
 Template 从原项目最终版本抽离，目标是提供可复制的世界无关技术骨架。默认世界是 `content/worlds/template-demo`，默认数据库目录是 `apps/server/.data`。当前数据库结构已包含 Area/Gate、剧情任务、日常待办、NPC/关系、通信、历史分支、模型 checkpoint、失败记录、调用诊断和行动执行计时字段。
